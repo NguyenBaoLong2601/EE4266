@@ -1,0 +1,50 @@
+{
+    "experiment": "E1",
+    "flow": [
+        "A-NON",
+        "C"
+    ],
+    "run_id": "E1-A-NON-r1",
+    "device": "esp32-2",
+    "device_ip": "10.42.0.36",
+    "gateway_ip": "10.42.0.1",
+    "flow_A": {
+        "coap_mode": "NON",
+        "coap_transport": "UDP",
+        "coap_port": 5683,
+        "mqtt_qos": 1,
+        "sample_period_ms": 1000,
+        "target_duration_s": 200
+    },
+    "flow_C": {
+        "mqtt_command_topic": "ee4266/g02/esp32-2/cmd/led",
+        "mqtt_ack_topic": "ee4266/g02/esp32-2/cmd/led/ack",
+        "mqtt_command_qos": 1,
+        "mqtt_ack_qos": 1,
+        "coap_method": "PUT",
+        "coap_type": "CON",
+        "coap_resource": "/actuator/led",
+        "commands": [
+            {
+                "cmd_id": "g02-NON-001",
+                "ver": 1,
+                "led": 1,
+                "expected_status": "applied"
+            },
+            {
+                "cmd_id": "g02-NON-002",
+                "ver": 2,
+                "led": 0,
+                "expected_status": "applied"
+            }
+        ]
+    },
+    "mqtt_broker": "192.168.100.2",
+    "mqtt_port": 1883,
+    "mqtt_group_id": "g02",
+    "gateway_csv": "",
+    "wifi_pcap": "wifi.pcap",
+    "up_pcap": "up.pcap",
+    "server_logger": "E1-A-NON-r1_raw_logger.log",
+    "finished_at": "2026-12-09T11:08:58.344285+00:00"
+}

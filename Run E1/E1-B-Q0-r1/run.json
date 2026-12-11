@@ -1,0 +1,43 @@
+{
+  "run_id": "E1-B-Q1-r1",
+  "experiment": "E1",
+  "mode": "B-Q1",
+  "seed": null,
+  "group_id": "g02",
+  "device_id": "esp32-1",
+  "esp_ip": "10.42.0.2",
+  "if_wifi": "wlp0s20f3",
+  "if_up": "enp3s0",
+  "netem": {"wifi": "none", "uplink": "none"},
+  "samples_target": 200,
+  "rate_hz": 0.5,
+  "warmup_sec": 10,
+  "drain_max_sec": 120,
+  "watch_sec": 30,
+  "mqtt": {
+    "broker": "192.168.100.2:1883",
+    "clean_session": 0,
+    "keep_alive_sec": 30,
+    "source_publish_qos": 1,
+    "bridge_publish_qos": 1,
+    "logger_client_id": "g02-e1-logger",
+    "logger_qos_requested": 2,
+    "logger_qos_granted": 2
+  },
+  "coap": {
+    "port": 5683,
+    "mode": "not_used_for_telemetry",
+    "ack_timeout_sec": 2,
+    "max_retransmit": 4,
+    "nstart": 1
+  },
+  "bridge_queue": {
+    "max_size": 500,
+    "policy": "drop_oldest"
+  },
+  "start_iso": "2026-12-06T11:29:55.657000+00:00",
+  "start_ms": 1796556595657,
+  "end_iso": "2026-12-06T11:30:03.657000+00:00",
+  "end_ms": 1796556603657,
+  "status": "completed"
+}
