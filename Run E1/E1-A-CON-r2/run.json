@@ -1,0 +1,81 @@
+{
+  "run_id": "E1-A-CON-r2",
+  "experiment": "A-CON + C",
+  "group_id": "g02",
+  "device_id": "esp32-2",
+  "esp32_ip": "10.42.0.36",
+  "gateway_ip": "10.42.0.1",
+
+  "mqtt_broker": "192.168.100.2",
+  "mqtt_port": 1883,
+
+  "coap_mode": "CON",
+  "coap_ack_timeout_seconds": 2,
+  "coap_max_retransmit": 4,
+  "coap_nstart": 1,
+
+  "mqtt_qos": 1,
+  "clean_session": 0,
+  "client_id_policy": "fixed",
+
+  "duration_seconds": 200,
+  "samples_target": 200,
+  "rate_hz": 1,
+
+  "flow_A": {
+    "enabled": true,
+    "protocol": "CoAP CON",
+    "endpoint": "/telemetry",
+    "mqtt_qos": 1,
+    "mqtt_topic": "ee4266/g02/esp32-2/sensor/temperature"
+  },
+
+  "flow_C": {
+    "enabled": true,
+    "protocol": "MQTT QoS 1 -> CoAP PUT CON",
+    "command_topic": "ee4266/g02/esp32-2/cmd/led",
+    "ack_topic": "ee4266/g02/esp32-2/cmd/led/ack",
+    "commands": [
+      {
+        "cmd_id": "g02-CON-001",
+        "ver": 1,
+        "led": 1,
+        "expected_status": "applied"
+      },
+      {
+        "cmd_id": "g02-CON-002",
+        "ver": 2,
+        "led": 0,
+        "expected_status": "applied"
+      }
+    ]
+  },
+
+  "bridge_mqtt": {
+    "clean_session": 0,
+    "client_id_policy": "fixed",
+    "publish_qos": 1,
+    "command_subscribe_qos": 1,
+    "reconnect_backoff_min_seconds": 1,
+    "reconnect_backoff_max_seconds": 8
+  },
+
+  "logger": {
+    "qos": 2,
+    "clean_session": 0,
+    "client_id_policy": "fixed"
+  },
+
+  "network": {
+    "condition": "none",
+    "netem": false
+  },
+
+  "artifacts": {
+    "wifi_pcap": "wifi.pcap",
+    "up_pcap": "up.pcap",
+    "bridge_log": "bridge.log",
+    "gateway_logs": "gw_logs/",
+    "server_logger": "~/ee4266_logs/E1-A-CON-r2_raw_logger.log"
+  }
+}

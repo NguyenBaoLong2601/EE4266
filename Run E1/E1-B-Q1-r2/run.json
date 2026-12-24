@@ -1,0 +1,56 @@
+{
+  "run_id": "E1-B-Q1-r2",
+  "experiment": "B-Q1",
+  "group_id": "g02",
+  "device_id": "esp32-1",
+  "esp32_ip": "10.42.0.50",
+  "gateway_ip": "10.42.0.1",
+  "mqtt_broker": "192.168.100.2",
+  "mqtt_port": 1883,
+
+  "mqtt_qos": 1,
+  "clean_session": 0,
+  "client_id_policy": "fixed",
+  "keep_alive_seconds": 30,
+  "outbound_expiry_min_seconds": 300,
+  "auto_reconnect": true,
+
+  "duration_seconds": 400,
+  "samples_target": 200,
+  "rate_hz": 0.5,
+
+  "flow_B": {
+    "enabled": true,
+    "protocol": "MQTT",
+    "publish_qos": 1,
+    "topic": "ee4266/g02/esp32-1/sensor/temp"
+  },
+
+  "bridge_mqtt": {
+    "clean_session": 0,
+    "client_id_policy": "fixed",
+    "publish_qos": 1,
+    "command_subscribe_qos": 1,
+    "reconnect_backoff_min_seconds": 1,
+    "reconnect_backoff_max_seconds": 8
+  },
+
+  "logger": {
+    "qos": 2,
+    "clean_session": 0,
+    "client_id_policy": "fixed"
+  },
+
+  "network": {
+    "condition": "none",
+    "netem": false
+  },
+
+  "artifacts": {
+    "wifi_pcap": "wifi.pcap",
+    "up_pcap": "up.pcap",
+    "bridge_log": "bridge.log",
+    "gateway_logs": "gw_logs/",
+    "server_logger": "~/ee4266_logs/E1-B-Q1-r1_raw_logger.log"
+  }
+}

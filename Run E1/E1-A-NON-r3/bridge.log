@@ -1,0 +1,1217 @@
+[GW-BOOT] CoAP coap://0.0.0.0:5683/telemetry
+[GW-BOOT] MQTT broker=192.168.100.2:1883 group=g02
+[GW-BOOT] telemetry topic=ee4266/{group}/{dev}/sensor/{sensor}
+[GW-BOOT] LED subscribe=ee4266/g02/esp32-2/cmd/led
+[GW-BOOT] LED ACK=ee4266/g02/esp32-2/cmd/led/ack
+[GW-BOOT] MODE subscribe=ee4266/g02/esp32-2/cmd/mode
+[GW-BOOT] MODE ACK=ee4266/g02/esp32-2/cmd/mode/ack
+[GW-BOOT] CONTROL subscribe=ee4266/g02/esp32-2/cmd/control
+[GW-BOOT] CONTROL ACK=ee4266/g02/esp32-2/cmd/control/ack
+[GW-BOOT] CoAP run endpoint=/control/run (STOP/START)
+[GW-BOOT] ESP32-2 fallback IP=10.42.0.35
+[MQTT] Connected 192.168.100.2:1883
+[MQTT] Subscribed: ee4266/g02/esp32-2/cmd/led
+[MQTT] Subscribed: ee4266/g02/esp32-2/cmd/mode
+[MQTT] Subscribed: ee4266/g02/esp32-2/cmd/control
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:13:501 t_accept=1797503615427 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:13:501 mid=2 t_pub_submit=1797503615427
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:13:501 t_accept=1797503615427 t_pub_submit=1797503615427 t_puback=1797503615429 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:13:502 t_accept=1797503616428 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:13:502 mid=3 t_pub_submit=1797503616428
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:13:502 t_accept=1797503616428 t_pub_submit=1797503616428 t_puback=1797503616430 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:2 t_accept=1797503624822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:2 mid=4 t_pub_submit=1797503624822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:2 t_accept=1797503624822 t_pub_submit=1797503624822 t_puback=1797503624824 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=1 evicted=0 coap_rx=3 dup_mid=0 enq=3 puback_ok=3 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:3 t_accept=1797503625817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:3 mid=5 t_pub_submit=1797503625817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:3 t_accept=1797503625817 t_pub_submit=1797503625817 t_puback=1797503625819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:4 t_accept=1797503626827 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:4 mid=6 t_pub_submit=1797503626828
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:4 t_accept=1797503626827 t_pub_submit=1797503626828 t_puback=1797503626829 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:5 t_accept=1797503627817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:5 mid=7 t_pub_submit=1797503627818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:5 t_accept=1797503627817 t_pub_submit=1797503627818 t_puback=1797503627819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:6 t_accept=1797503628824 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:6 mid=8 t_pub_submit=1797503628824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:6 t_accept=1797503628824 t_pub_submit=1797503628824 t_puback=1797503628825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:7 t_accept=1797503629817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:7 mid=9 t_pub_submit=1797503629818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:7 t_accept=1797503629817 t_pub_submit=1797503629818 t_puback=1797503629819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:8 t_accept=1797503630816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:8 mid=10 t_pub_submit=1797503630816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:8 t_accept=1797503630816 t_pub_submit=1797503630816 t_puback=1797503630817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:9 t_accept=1797503631823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:9 mid=11 t_pub_submit=1797503631824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:9 t_accept=1797503631823 t_pub_submit=1797503631824 t_puback=1797503631825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:1 t_accept=1797503632818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:1 mid=12 t_pub_submit=1797503632819
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:10 t_accept=1797503632819 q_len=2 -> 2.04
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:1 t_accept=1797503632818 t_pub_submit=1797503632819 t_puback=1797503632819 q_after=1 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:10 mid=13 t_pub_submit=1797503632819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:10 t_accept=1797503632819 t_pub_submit=1797503632819 t_puback=1797503632820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:11 t_accept=1797503633821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:11 mid=14 t_pub_submit=1797503633822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:11 t_accept=1797503633821 t_pub_submit=1797503633822 t_puback=1797503633822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:12 t_accept=1797503634820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:12 mid=15 t_pub_submit=1797503634820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:12 t_accept=1797503634820 t_pub_submit=1797503634820 t_puback=1797503634820 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=14 dup_mid=0 enq=14 puback_ok=14 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:13 t_accept=1797503635822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:13 mid=16 t_pub_submit=1797503635822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:13 t_accept=1797503635822 t_pub_submit=1797503635822 t_puback=1797503635823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:14 t_accept=1797503636819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:14 mid=17 t_pub_submit=1797503636819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:14 t_accept=1797503636819 t_pub_submit=1797503636819 t_puback=1797503636820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:15 t_accept=1797503637818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:15 mid=18 t_pub_submit=1797503637819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:15 t_accept=1797503637818 t_pub_submit=1797503637819 t_puback=1797503637820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:16 t_accept=1797503638821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:16 mid=19 t_pub_submit=1797503638821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:16 t_accept=1797503638821 t_pub_submit=1797503638821 t_puback=1797503638822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:17 t_accept=1797503639816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:17 mid=20 t_pub_submit=1797503639816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:17 t_accept=1797503639816 t_pub_submit=1797503639816 t_puback=1797503639817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:18 t_accept=1797503640816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:18 mid=21 t_pub_submit=1797503640816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:18 t_accept=1797503640816 t_pub_submit=1797503640816 t_puback=1797503640817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:19 t_accept=1797503641823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:19 mid=22 t_pub_submit=1797503641823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:19 t_accept=1797503641823 t_pub_submit=1797503641823 t_puback=1797503641824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:20 t_accept=1797503642821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:20 mid=23 t_pub_submit=1797503642822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:20 t_accept=1797503642821 t_pub_submit=1797503642822 t_puback=1797503642823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:21 t_accept=1797503643817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:21 mid=24 t_pub_submit=1797503643817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:21 t_accept=1797503643817 t_pub_submit=1797503643817 t_puback=1797503643819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:22 t_accept=1797503644821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:22 mid=25 t_pub_submit=1797503644821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:22 t_accept=1797503644821 t_pub_submit=1797503644821 t_puback=1797503644822 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=24 dup_mid=0 enq=24 puback_ok=24 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:23 t_accept=1797503645816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:23 mid=26 t_pub_submit=1797503645816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:23 t_accept=1797503645816 t_pub_submit=1797503645816 t_puback=1797503645817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:24 t_accept=1797503646826 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:24 mid=27 t_pub_submit=1797503646827
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:24 t_accept=1797503646826 t_pub_submit=1797503646827 t_puback=1797503646828 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:25 t_accept=1797503647817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:25 mid=28 t_pub_submit=1797503647817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:25 t_accept=1797503647817 t_pub_submit=1797503647817 t_puback=1797503647819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:26 t_accept=1797503648817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:26 mid=29 t_pub_submit=1797503648818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:26 t_accept=1797503648817 t_pub_submit=1797503648818 t_puback=1797503648819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:27 t_accept=1797503649822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:27 mid=30 t_pub_submit=1797503649822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:27 t_accept=1797503649822 t_pub_submit=1797503649822 t_puback=1797503649824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:28 t_accept=1797503650818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:28 mid=31 t_pub_submit=1797503650818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:28 t_accept=1797503650818 t_pub_submit=1797503650818 t_puback=1797503650820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:29 t_accept=1797503651827 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:29 mid=32 t_pub_submit=1797503651827
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:29 t_accept=1797503651827 t_pub_submit=1797503651827 t_puback=1797503651829 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:30 t_accept=1797503652819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:30 mid=33 t_pub_submit=1797503652820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:30 t_accept=1797503652819 t_pub_submit=1797503652820 t_puback=1797503652821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:31 t_accept=1797503653821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:31 mid=34 t_pub_submit=1797503653821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:31 t_accept=1797503653821 t_pub_submit=1797503653821 t_puback=1797503653822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:32 t_accept=1797503654817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:32 mid=35 t_pub_submit=1797503654818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:32 t_accept=1797503654817 t_pub_submit=1797503654818 t_puback=1797503654819 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=34 dup_mid=0 enq=34 puback_ok=34 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:33 t_accept=1797503655823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:33 mid=36 t_pub_submit=1797503655823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:33 t_accept=1797503655823 t_pub_submit=1797503655823 t_puback=1797503655825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:34 t_accept=1797503656822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:34 mid=37 t_pub_submit=1797503656822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:34 t_accept=1797503656822 t_pub_submit=1797503656822 t_puback=1797503656824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:35 t_accept=1797503657817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:35 mid=38 t_pub_submit=1797503657817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:35 t_accept=1797503657817 t_pub_submit=1797503657817 t_puback=1797503657819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:36 t_accept=1797503658820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:36 mid=39 t_pub_submit=1797503658821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:36 t_accept=1797503658820 t_pub_submit=1797503658821 t_puback=1797503658822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:37 t_accept=1797503659829 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:37 mid=40 t_pub_submit=1797503659829
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:37 t_accept=1797503659829 t_pub_submit=1797503659829 t_puback=1797503659831 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:38 t_accept=1797503660817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:38 mid=41 t_pub_submit=1797503660817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:38 t_accept=1797503660817 t_pub_submit=1797503660817 t_puback=1797503660819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:39 t_accept=1797503661817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:39 mid=42 t_pub_submit=1797503661817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:39 t_accept=1797503661817 t_pub_submit=1797503661817 t_puback=1797503661819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:40 t_accept=1797503662822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:40 mid=43 t_pub_submit=1797503662822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:40 t_accept=1797503662822 t_pub_submit=1797503662822 t_puback=1797503662824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:41 t_accept=1797503663817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:41 mid=44 t_pub_submit=1797503663817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:41 t_accept=1797503663817 t_pub_submit=1797503663817 t_puback=1797503663819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:42 t_accept=1797503664823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:42 mid=45 t_pub_submit=1797503664824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:42 t_accept=1797503664823 t_pub_submit=1797503664824 t_puback=1797503664826 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=44 dup_mid=0 enq=44 puback_ok=44 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:43 t_accept=1797503665818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:43 mid=46 t_pub_submit=1797503665819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:43 t_accept=1797503665818 t_pub_submit=1797503665819 t_puback=1797503665820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:44 t_accept=1797503666817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:44 mid=47 t_pub_submit=1797503666818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:44 t_accept=1797503666817 t_pub_submit=1797503666818 t_puback=1797503666819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:45 t_accept=1797503667830 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:45 mid=48 t_pub_submit=1797503667830
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:45 t_accept=1797503667830 t_pub_submit=1797503667830 t_puback=1797503667832 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:46 t_accept=1797503668817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:46 mid=49 t_pub_submit=1797503668818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:46 t_accept=1797503668817 t_pub_submit=1797503668818 t_puback=1797503668819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:47 t_accept=1797503669817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:47 mid=50 t_pub_submit=1797503669818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:47 t_accept=1797503669817 t_pub_submit=1797503669818 t_puback=1797503669819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:48 t_accept=1797503670822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:48 mid=51 t_pub_submit=1797503670822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:48 t_accept=1797503670822 t_pub_submit=1797503670822 t_puback=1797503670824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:49 t_accept=1797503671819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:49 mid=52 t_pub_submit=1797503671820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:49 t_accept=1797503671819 t_pub_submit=1797503671820 t_puback=1797503671821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:50 t_accept=1797503672822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:50 mid=53 t_pub_submit=1797503672823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:50 t_accept=1797503672822 t_pub_submit=1797503672823 t_puback=1797503672824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:51 t_accept=1797503673817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:51 mid=54 t_pub_submit=1797503673818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:51 t_accept=1797503673817 t_pub_submit=1797503673818 t_puback=1797503673819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:52 t_accept=1797503674817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:52 mid=55 t_pub_submit=1797503674818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:52 t_accept=1797503674817 t_pub_submit=1797503674818 t_puback=1797503674819 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=54 dup_mid=0 enq=54 puback_ok=54 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:53 t_accept=1797503675823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:53 mid=56 t_pub_submit=1797503675823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:53 t_accept=1797503675823 t_pub_submit=1797503675823 t_puback=1797503675825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:54 t_accept=1797503676817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:54 mid=57 t_pub_submit=1797503676817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:54 t_accept=1797503676817 t_pub_submit=1797503676817 t_puback=1797503676819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:55 t_accept=1797503677821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:55 mid=58 t_pub_submit=1797503677821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:55 t_accept=1797503677821 t_pub_submit=1797503677821 t_puback=1797503677823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:56 t_accept=1797503678816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:56 mid=59 t_pub_submit=1797503678817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:56 t_accept=1797503678816 t_pub_submit=1797503678817 t_puback=1797503678818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:57 t_accept=1797503679816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:57 mid=60 t_pub_submit=1797503679817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:57 t_accept=1797503679816 t_pub_submit=1797503679817 t_puback=1797503679818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:58 t_accept=1797503680833 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:58 mid=61 t_pub_submit=1797503680833
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:58 t_accept=1797503680833 t_pub_submit=1797503680833 t_puback=1797503680834 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:59 t_accept=1797503681816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:59 mid=62 t_pub_submit=1797503681817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:59 t_accept=1797503681816 t_pub_submit=1797503681817 t_puback=1797503681817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:60 t_accept=1797503682818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:60 mid=63 t_pub_submit=1797503682818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:60 t_accept=1797503682818 t_pub_submit=1797503682818 t_puback=1797503682820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:61 t_accept=1797503683821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:61 mid=64 t_pub_submit=1797503683822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:61 t_accept=1797503683821 t_pub_submit=1797503683822 t_puback=1797503683823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:62 t_accept=1797503684819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:62 mid=65 t_pub_submit=1797503684820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:62 t_accept=1797503684819 t_pub_submit=1797503684820 t_puback=1797503684821 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=64 dup_mid=0 enq=64 puback_ok=64 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:63 t_accept=1797503685821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:63 mid=66 t_pub_submit=1797503685821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:63 t_accept=1797503685821 t_pub_submit=1797503685821 t_puback=1797503685823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:64 t_accept=1797503686816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:64 mid=67 t_pub_submit=1797503686817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:64 t_accept=1797503686816 t_pub_submit=1797503686817 t_puback=1797503686818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:65 t_accept=1797503687816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:65 mid=68 t_pub_submit=1797503687817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:65 t_accept=1797503687816 t_pub_submit=1797503687817 t_puback=1797503687818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:66 t_accept=1797503688822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:66 mid=69 t_pub_submit=1797503688822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:66 t_accept=1797503688822 t_pub_submit=1797503688822 t_puback=1797503688824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:67 t_accept=1797503689816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:67 mid=70 t_pub_submit=1797503689817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:67 t_accept=1797503689816 t_pub_submit=1797503689817 t_puback=1797503689818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:68 t_accept=1797503690822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:68 mid=71 t_pub_submit=1797503690822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:68 t_accept=1797503690822 t_pub_submit=1797503690822 t_puback=1797503690824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:69 t_accept=1797503691816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:69 mid=72 t_pub_submit=1797503691817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:69 t_accept=1797503691816 t_pub_submit=1797503691817 t_puback=1797503691818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:70 t_accept=1797503692819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:70 mid=73 t_pub_submit=1797503692820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:70 t_accept=1797503692819 t_pub_submit=1797503692820 t_puback=1797503692821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:71 t_accept=1797503693822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:71 mid=74 t_pub_submit=1797503693822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:71 t_accept=1797503693822 t_pub_submit=1797503693822 t_puback=1797503693823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:72 t_accept=1797503694818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:72 mid=75 t_pub_submit=1797503694818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:72 t_accept=1797503694818 t_pub_submit=1797503694818 t_puback=1797503694820 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=74 dup_mid=0 enq=74 puback_ok=74 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:73 t_accept=1797503695817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:73 mid=76 t_pub_submit=1797503695817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:73 t_accept=1797503695817 t_pub_submit=1797503695817 t_puback=1797503695819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:74 t_accept=1797503696821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:74 mid=77 t_pub_submit=1797503696822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:74 t_accept=1797503696821 t_pub_submit=1797503696822 t_puback=1797503696823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:75 t_accept=1797503697819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:75 mid=78 t_pub_submit=1797503697819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:75 t_accept=1797503697819 t_pub_submit=1797503697819 t_puback=1797503697820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:76 t_accept=1797503698815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:76 mid=79 t_pub_submit=1797503698816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:76 t_accept=1797503698815 t_pub_submit=1797503698816 t_puback=1797503698816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:77 t_accept=1797503699821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:77 mid=80 t_pub_submit=1797503699821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:77 t_accept=1797503699821 t_pub_submit=1797503699821 t_puback=1797503699822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:78 t_accept=1797503700815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:78 mid=81 t_pub_submit=1797503700815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:78 t_accept=1797503700815 t_pub_submit=1797503700815 t_puback=1797503700816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:79 t_accept=1797503701821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:79 mid=82 t_pub_submit=1797503701821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:79 t_accept=1797503701821 t_pub_submit=1797503701821 t_puback=1797503701822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:80 t_accept=1797503702819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:80 mid=83 t_pub_submit=1797503702820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:80 t_accept=1797503702819 t_pub_submit=1797503702820 t_puback=1797503702821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:81 t_accept=1797503703822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:81 mid=84 t_pub_submit=1797503703823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:81 t_accept=1797503703822 t_pub_submit=1797503703823 t_puback=1797503703824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:82 t_accept=1797503704816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:82 mid=85 t_pub_submit=1797503704816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:82 t_accept=1797503704816 t_pub_submit=1797503704816 t_puback=1797503704817 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=84 dup_mid=0 enq=84 puback_ok=84 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:83 t_accept=1797503705816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:83 mid=86 t_pub_submit=1797503705816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:83 t_accept=1797503705816 t_pub_submit=1797503705816 t_puback=1797503705818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:84 t_accept=1797503706822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:84 mid=87 t_pub_submit=1797503706822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:84 t_accept=1797503706822 t_pub_submit=1797503706822 t_puback=1797503706824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:85 t_accept=1797503707815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:85 mid=88 t_pub_submit=1797503707815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:85 t_accept=1797503707815 t_pub_submit=1797503707815 t_puback=1797503707816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:86 t_accept=1797503708815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:86 mid=89 t_pub_submit=1797503708815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:86 t_accept=1797503708815 t_pub_submit=1797503708815 t_puback=1797503708816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:87 t_accept=1797503709829 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:87 mid=90 t_pub_submit=1797503709830
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:87 t_accept=1797503709829 t_pub_submit=1797503709830 t_puback=1797503709831 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:88 t_accept=1797503710817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:88 mid=91 t_pub_submit=1797503710817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:88 t_accept=1797503710817 t_pub_submit=1797503710817 t_puback=1797503710819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:89 t_accept=1797503711827 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:89 mid=92 t_pub_submit=1797503711828
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:89 t_accept=1797503711827 t_pub_submit=1797503711828 t_puback=1797503711829 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:90 t_accept=1797503712823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:90 mid=93 t_pub_submit=1797503712824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:90 t_accept=1797503712823 t_pub_submit=1797503712824 t_puback=1797503712825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:91 t_accept=1797503713823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:91 mid=94 t_pub_submit=1797503713823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:91 t_accept=1797503713823 t_pub_submit=1797503713823 t_puback=1797503713824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:92 t_accept=1797503714831 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:92 mid=95 t_pub_submit=1797503714831
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:92 t_accept=1797503714831 t_pub_submit=1797503714831 t_puback=1797503714833 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=2 evicted=0 coap_rx=94 dup_mid=0 enq=94 puback_ok=94 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:93 t_accept=1797503715816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:93 mid=96 t_pub_submit=1797503715816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:93 t_accept=1797503715816 t_pub_submit=1797503715816 t_puback=1797503715818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:94 t_accept=1797503716820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:94 mid=97 t_pub_submit=1797503716820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:94 t_accept=1797503716820 t_pub_submit=1797503716820 t_puback=1797503716821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:95 t_accept=1797503717821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:95 mid=98 t_pub_submit=1797503717822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:95 t_accept=1797503717821 t_pub_submit=1797503717822 t_puback=1797503717823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:96 t_accept=1797503718816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:96 mid=99 t_pub_submit=1797503718816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:96 t_accept=1797503718816 t_pub_submit=1797503718816 t_puback=1797503718818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:97 t_accept=1797503719824 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:97 mid=100 t_pub_submit=1797503719825
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:97 t_accept=1797503719824 t_pub_submit=1797503719825 t_puback=1797503719827 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:98 t_accept=1797503720817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:98 mid=101 t_pub_submit=1797503720817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:98 t_accept=1797503720817 t_pub_submit=1797503720817 t_puback=1797503720819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:99 t_accept=1797503721821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:99 mid=102 t_pub_submit=1797503721822
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:100 t_accept=1797503722816 q_len=2 -> 2.04
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:101 t_accept=1797503723821 q_len=3 -> 2.04
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:102 t_accept=1797503724818 q_len=4 -> 2.04
+[GW-STATS] q_cur=4 max_q=4 evicted=0 coap_rx=104 dup_mid=0 enq=104 puback_ok=100 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:103 t_accept=1797503725816 q_len=5 -> 2.04
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:104 t_accept=1797503726821 q_len=6 -> 2.04
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:105 t_accept=1797503727816 q_len=7 -> 2.04
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:99 t_accept=1797503721821 t_pub_submit=1797503721822 t_puback=1797503727959 q_after=6 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:100 mid=103 t_pub_submit=1797503727960
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:100 t_accept=1797503722816 t_pub_submit=1797503727960 t_puback=1797503727961 q_after=5 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:101 mid=104 t_pub_submit=1797503727961
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:101 t_accept=1797503723821 t_pub_submit=1797503727961 t_puback=1797503727962 q_after=4 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:102 mid=105 t_pub_submit=1797503727962
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:102 t_accept=1797503724818 t_pub_submit=1797503727962 t_puback=1797503727963 q_after=3 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:103 mid=106 t_pub_submit=1797503727963
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:103 t_accept=1797503725816 t_pub_submit=1797503727963 t_puback=1797503727964 q_after=2 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:104 mid=107 t_pub_submit=1797503727965
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:104 t_accept=1797503726821 t_pub_submit=1797503727965 t_puback=1797503727965 q_after=1 -> POPPED
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:105 mid=108 t_pub_submit=1797503727966
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:105 t_accept=1797503727816 t_pub_submit=1797503727966 t_puback=1797503727966 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:106 t_accept=1797503728816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:106 mid=109 t_pub_submit=1797503728816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:106 t_accept=1797503728816 t_pub_submit=1797503728816 t_puback=1797503728818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:107 t_accept=1797503729828 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:107 mid=110 t_pub_submit=1797503729829
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:107 t_accept=1797503729828 t_pub_submit=1797503729829 t_puback=1797503729831 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:108 t_accept=1797503730816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:108 mid=111 t_pub_submit=1797503730816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:108 t_accept=1797503730816 t_pub_submit=1797503730816 t_puback=1797503730818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:109 t_accept=1797503731820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:109 mid=112 t_pub_submit=1797503731820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:109 t_accept=1797503731820 t_pub_submit=1797503731820 t_puback=1797503731821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:110 t_accept=1797503732822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:110 mid=113 t_pub_submit=1797503732822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:110 t_accept=1797503732822 t_pub_submit=1797503732822 t_puback=1797503732824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:111 t_accept=1797503733816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:111 mid=114 t_pub_submit=1797503733816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:111 t_accept=1797503733816 t_pub_submit=1797503733816 t_puback=1797503733817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:112 t_accept=1797503734817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:112 mid=115 t_pub_submit=1797503734817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:112 t_accept=1797503734817 t_pub_submit=1797503734817 t_puback=1797503734818 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=114 dup_mid=0 enq=114 puback_ok=114 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:113 t_accept=1797503735822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:113 mid=116 t_pub_submit=1797503735822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:113 t_accept=1797503735822 t_pub_submit=1797503735822 t_puback=1797503735824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:114 t_accept=1797503736815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:114 mid=117 t_pub_submit=1797503736815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:114 t_accept=1797503736815 t_pub_submit=1797503736815 t_puback=1797503736817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:115 t_accept=1797503737820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:115 mid=118 t_pub_submit=1797503737821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:115 t_accept=1797503737820 t_pub_submit=1797503737821 t_puback=1797503737822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:116 t_accept=1797503738817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:116 mid=119 t_pub_submit=1797503738817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:116 t_accept=1797503738817 t_pub_submit=1797503738817 t_puback=1797503738818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:117 t_accept=1797503739816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:117 mid=120 t_pub_submit=1797503739816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:117 t_accept=1797503739816 t_pub_submit=1797503739816 t_puback=1797503739818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:118 t_accept=1797503740821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:118 mid=121 t_pub_submit=1797503740821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:118 t_accept=1797503740821 t_pub_submit=1797503740821 t_puback=1797503740823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:119 t_accept=1797503741816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:119 mid=122 t_pub_submit=1797503741817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:119 t_accept=1797503741816 t_pub_submit=1797503741817 t_puback=1797503741818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:120 t_accept=1797503742816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:120 mid=123 t_pub_submit=1797503742816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:120 t_accept=1797503742816 t_pub_submit=1797503742816 t_puback=1797503742818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:121 t_accept=1797503743821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:121 mid=124 t_pub_submit=1797503743821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:121 t_accept=1797503743821 t_pub_submit=1797503743821 t_puback=1797503743822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:122 t_accept=1797503744819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:122 mid=125 t_pub_submit=1797503744820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:122 t_accept=1797503744819 t_pub_submit=1797503744820 t_puback=1797503744821 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=124 dup_mid=0 enq=124 puback_ok=124 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:123 t_accept=1797503745822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:123 mid=126 t_pub_submit=1797503745822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:123 t_accept=1797503745822 t_pub_submit=1797503745822 t_puback=1797503745823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:124 t_accept=1797503746817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:124 mid=127 t_pub_submit=1797503746818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:124 t_accept=1797503746817 t_pub_submit=1797503746818 t_puback=1797503746819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:125 t_accept=1797503747816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:125 mid=128 t_pub_submit=1797503747816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:125 t_accept=1797503747816 t_pub_submit=1797503747816 t_puback=1797503747818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:126 t_accept=1797503748829 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:126 mid=129 t_pub_submit=1797503748829
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:126 t_accept=1797503748829 t_pub_submit=1797503748829 t_puback=1797503748831 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:127 t_accept=1797503749819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:127 mid=130 t_pub_submit=1797503749819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:127 t_accept=1797503749819 t_pub_submit=1797503749819 t_puback=1797503749821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:128 t_accept=1797503750821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:128 mid=131 t_pub_submit=1797503750821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:128 t_accept=1797503750821 t_pub_submit=1797503750821 t_puback=1797503750823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:129 t_accept=1797503751816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:129 mid=132 t_pub_submit=1797503751816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:129 t_accept=1797503751816 t_pub_submit=1797503751816 t_puback=1797503751818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:130 t_accept=1797503752821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:130 mid=133 t_pub_submit=1797503752821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:130 t_accept=1797503752821 t_pub_submit=1797503752821 t_puback=1797503752823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:131 t_accept=1797503753816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:131 mid=134 t_pub_submit=1797503753817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:131 t_accept=1797503753816 t_pub_submit=1797503753817 t_puback=1797503753818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:132 t_accept=1797503754815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:132 mid=135 t_pub_submit=1797503754816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:132 t_accept=1797503754815 t_pub_submit=1797503754816 t_puback=1797503754817 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=134 dup_mid=0 enq=134 puback_ok=134 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:133 t_accept=1797503755821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:133 mid=136 t_pub_submit=1797503755822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:133 t_accept=1797503755821 t_pub_submit=1797503755822 t_puback=1797503755823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:134 t_accept=1797503756815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:134 mid=137 t_pub_submit=1797503756816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:134 t_accept=1797503756815 t_pub_submit=1797503756816 t_puback=1797503756817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:135 t_accept=1797503757818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:135 mid=138 t_pub_submit=1797503757819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:135 t_accept=1797503757818 t_pub_submit=1797503757819 t_puback=1797503757820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:136 t_accept=1797503758822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:136 mid=139 t_pub_submit=1797503758822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:136 t_accept=1797503758822 t_pub_submit=1797503758822 t_puback=1797503758824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:137 t_accept=1797503759817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:137 mid=140 t_pub_submit=1797503759818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:137 t_accept=1797503759817 t_pub_submit=1797503759818 t_puback=1797503759819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:138 t_accept=1797503760815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:138 mid=141 t_pub_submit=1797503760816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:138 t_accept=1797503760815 t_pub_submit=1797503760816 t_puback=1797503760818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:139 t_accept=1797503761820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:139 mid=142 t_pub_submit=1797503761821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:139 t_accept=1797503761820 t_pub_submit=1797503761821 t_puback=1797503761822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:140 t_accept=1797503762817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:140 mid=143 t_pub_submit=1797503762817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:140 t_accept=1797503762817 t_pub_submit=1797503762817 t_puback=1797503762819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:141 t_accept=1797503763821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:141 mid=144 t_pub_submit=1797503763821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:141 t_accept=1797503763821 t_pub_submit=1797503763821 t_puback=1797503763823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:142 t_accept=1797503764820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:142 mid=145 t_pub_submit=1797503764821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:142 t_accept=1797503764820 t_pub_submit=1797503764821 t_puback=1797503764823 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=144 dup_mid=0 enq=144 puback_ok=144 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:143 t_accept=1797503765818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:143 mid=146 t_pub_submit=1797503765819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:143 t_accept=1797503765818 t_pub_submit=1797503765819 t_puback=1797503765820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:144 t_accept=1797503766821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:144 mid=147 t_pub_submit=1797503766821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:144 t_accept=1797503766821 t_pub_submit=1797503766821 t_puback=1797503766823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:145 t_accept=1797503767826 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:145 mid=148 t_pub_submit=1797503767826
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:145 t_accept=1797503767826 t_pub_submit=1797503767826 t_puback=1797503767828 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:146 t_accept=1797503768820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:146 mid=149 t_pub_submit=1797503768821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:146 t_accept=1797503768820 t_pub_submit=1797503768821 t_puback=1797503768823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:147 t_accept=1797503769815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:147 mid=150 t_pub_submit=1797503769815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:147 t_accept=1797503769815 t_pub_submit=1797503769815 t_puback=1797503769817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:148 t_accept=1797503770823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:148 mid=151 t_pub_submit=1797503770823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:148 t_accept=1797503770823 t_pub_submit=1797503770823 t_puback=1797503770825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:149 t_accept=1797503771823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:149 mid=152 t_pub_submit=1797503771824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:149 t_accept=1797503771823 t_pub_submit=1797503771824 t_puback=1797503771825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:150 t_accept=1797503772823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:150 mid=153 t_pub_submit=1797503772824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:150 t_accept=1797503772823 t_pub_submit=1797503772824 t_puback=1797503772825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:151 t_accept=1797503773820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:151 mid=154 t_pub_submit=1797503773820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:151 t_accept=1797503773820 t_pub_submit=1797503773820 t_puback=1797503773822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:152 t_accept=1797503774816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:152 mid=155 t_pub_submit=1797503774816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:152 t_accept=1797503774816 t_pub_submit=1797503774816 t_puback=1797503774818 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=154 dup_mid=0 enq=154 puback_ok=154 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:153 t_accept=1797503775820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:153 mid=156 t_pub_submit=1797503775821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:153 t_accept=1797503775820 t_pub_submit=1797503775821 t_puback=1797503775822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:154 t_accept=1797503776816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:154 mid=157 t_pub_submit=1797503776817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:154 t_accept=1797503776816 t_pub_submit=1797503776817 t_puback=1797503776818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:155 t_accept=1797503777824 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:155 mid=158 t_pub_submit=1797503777825
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:155 t_accept=1797503777824 t_pub_submit=1797503777825 t_puback=1797503777826 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:156 t_accept=1797503778817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:156 mid=159 t_pub_submit=1797503778818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:156 t_accept=1797503778817 t_pub_submit=1797503778818 t_puback=1797503778819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:157 t_accept=1797503779821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:157 mid=160 t_pub_submit=1797503779822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:157 t_accept=1797503779821 t_pub_submit=1797503779822 t_puback=1797503779824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:158 t_accept=1797503780818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:158 mid=161 t_pub_submit=1797503780818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:158 t_accept=1797503780818 t_pub_submit=1797503780818 t_puback=1797503780820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:159 t_accept=1797503781819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:159 mid=162 t_pub_submit=1797503781820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:159 t_accept=1797503781819 t_pub_submit=1797503781820 t_puback=1797503781821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:160 t_accept=1797503782821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:160 mid=163 t_pub_submit=1797503782821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:160 t_accept=1797503782821 t_pub_submit=1797503782821 t_puback=1797503782823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:161 t_accept=1797503783815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:161 mid=164 t_pub_submit=1797503783816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:161 t_accept=1797503783815 t_pub_submit=1797503783816 t_puback=1797503783818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:162 t_accept=1797503784820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:162 mid=165 t_pub_submit=1797503784821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:162 t_accept=1797503784820 t_pub_submit=1797503784821 t_puback=1797503784822 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=164 dup_mid=0 enq=164 puback_ok=164 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:163 t_accept=1797503785815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:163 mid=166 t_pub_submit=1797503785815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:163 t_accept=1797503785815 t_pub_submit=1797503785815 t_puback=1797503785817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:164 t_accept=1797503786818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:164 mid=167 t_pub_submit=1797503786819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:164 t_accept=1797503786818 t_pub_submit=1797503786819 t_puback=1797503786821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:165 t_accept=1797503787821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:165 mid=168 t_pub_submit=1797503787821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:165 t_accept=1797503787821 t_pub_submit=1797503787821 t_puback=1797503787823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:166 t_accept=1797503788815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:166 mid=169 t_pub_submit=1797503788816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:166 t_accept=1797503788815 t_pub_submit=1797503788816 t_puback=1797503788818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:167 t_accept=1797503789815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:167 mid=170 t_pub_submit=1797503789815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:167 t_accept=1797503789815 t_pub_submit=1797503789815 t_puback=1797503789817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:168 t_accept=1797503790834 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:168 mid=171 t_pub_submit=1797503790834
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:168 t_accept=1797503790834 t_pub_submit=1797503790834 t_puback=1797503790836 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:169 t_accept=1797503791817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:169 mid=172 t_pub_submit=1797503791818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:169 t_accept=1797503791817 t_pub_submit=1797503791818 t_puback=1797503791820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:170 t_accept=1797503792820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:170 mid=173 t_pub_submit=1797503792821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:170 t_accept=1797503792820 t_pub_submit=1797503792821 t_puback=1797503792823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:171 t_accept=1797503793815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:171 mid=174 t_pub_submit=1797503793816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:171 t_accept=1797503793815 t_pub_submit=1797503793816 t_puback=1797503793818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:172 t_accept=1797503794825 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:172 mid=175 t_pub_submit=1797503794826
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:172 t_accept=1797503794825 t_pub_submit=1797503794826 t_puback=1797503794827 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=174 dup_mid=0 enq=174 puback_ok=174 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:173 t_accept=1797503795821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:173 mid=176 t_pub_submit=1797503795821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:173 t_accept=1797503795821 t_pub_submit=1797503795821 t_puback=1797503795823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:174 t_accept=1797503796815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:174 mid=177 t_pub_submit=1797503796815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:174 t_accept=1797503796815 t_pub_submit=1797503796815 t_puback=1797503796817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:175 t_accept=1797503797817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:175 mid=178 t_pub_submit=1797503797817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:175 t_accept=1797503797817 t_pub_submit=1797503797817 t_puback=1797503797819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:176 t_accept=1797503798820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:176 mid=179 t_pub_submit=1797503798821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:176 t_accept=1797503798820 t_pub_submit=1797503798821 t_puback=1797503798823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:177 t_accept=1797503799821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:177 mid=180 t_pub_submit=1797503799822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:177 t_accept=1797503799821 t_pub_submit=1797503799822 t_puback=1797503799823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:178 t_accept=1797503800820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:178 mid=181 t_pub_submit=1797503800821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:178 t_accept=1797503800820 t_pub_submit=1797503800821 t_puback=1797503800823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:179 t_accept=1797503801815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:179 mid=182 t_pub_submit=1797503801815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:179 t_accept=1797503801815 t_pub_submit=1797503801815 t_puback=1797503801817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:180 t_accept=1797503802865 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:180 mid=183 t_pub_submit=1797503802866
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:180 t_accept=1797503802865 t_pub_submit=1797503802866 t_puback=1797503802867 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:181 t_accept=1797503803837 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:181 mid=184 t_pub_submit=1797503803837
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:181 t_accept=1797503803837 t_pub_submit=1797503803837 t_puback=1797503803839 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:182 t_accept=1797503804830 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:182 mid=185 t_pub_submit=1797503804831
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:182 t_accept=1797503804830 t_pub_submit=1797503804831 t_puback=1797503804833 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=184 dup_mid=0 enq=184 puback_ok=184 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:183 t_accept=1797503805834 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:183 mid=186 t_pub_submit=1797503805834
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:183 t_accept=1797503805834 t_pub_submit=1797503805834 t_puback=1797503805835 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:184 t_accept=1797503806816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:184 mid=187 t_pub_submit=1797503806816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:184 t_accept=1797503806816 t_pub_submit=1797503806816 t_puback=1797503806818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:185 t_accept=1797503807834 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:185 mid=188 t_pub_submit=1797503807835
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:185 t_accept=1797503807834 t_pub_submit=1797503807835 t_puback=1797503807837 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:186 t_accept=1797503808821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:186 mid=189 t_pub_submit=1797503808821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:186 t_accept=1797503808821 t_pub_submit=1797503808821 t_puback=1797503808823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:187 t_accept=1797503809820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:187 mid=190 t_pub_submit=1797503809821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:187 t_accept=1797503809820 t_pub_submit=1797503809821 t_puback=1797503809822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:188 t_accept=1797503810817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:188 mid=191 t_pub_submit=1797503810818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:188 t_accept=1797503810817 t_pub_submit=1797503810818 t_puback=1797503810819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:189 t_accept=1797503811825 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:189 mid=192 t_pub_submit=1797503811826
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:189 t_accept=1797503811825 t_pub_submit=1797503811826 t_puback=1797503811827 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:190 t_accept=1797503812815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:190 mid=193 t_pub_submit=1797503812815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:190 t_accept=1797503812815 t_pub_submit=1797503812815 t_puback=1797503812817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:191 t_accept=1797503813820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:191 mid=194 t_pub_submit=1797503813821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:191 t_accept=1797503813820 t_pub_submit=1797503813821 t_puback=1797503813822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:192 t_accept=1797503814814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:192 mid=195 t_pub_submit=1797503814815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:192 t_accept=1797503814814 t_pub_submit=1797503814815 t_puback=1797503814817 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=194 dup_mid=0 enq=194 puback_ok=194 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:193 t_accept=1797503815822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:193 mid=196 t_pub_submit=1797503815823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:193 t_accept=1797503815822 t_pub_submit=1797503815823 t_puback=1797503815824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:194 t_accept=1797503816819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:194 mid=197 t_pub_submit=1797503816820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:194 t_accept=1797503816819 t_pub_submit=1797503816820 t_puback=1797503816821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:195 t_accept=1797503817816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:195 mid=198 t_pub_submit=1797503817816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:195 t_accept=1797503817816 t_pub_submit=1797503817816 t_puback=1797503817818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:196 t_accept=1797503818841 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:196 mid=199 t_pub_submit=1797503818841
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:196 t_accept=1797503818841 t_pub_submit=1797503818841 t_puback=1797503818843 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:197 t_accept=1797503819815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:197 mid=200 t_pub_submit=1797503819815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:197 t_accept=1797503819815 t_pub_submit=1797503819815 t_puback=1797503819817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:198 t_accept=1797503820840 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:198 mid=201 t_pub_submit=1797503820841
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:198 t_accept=1797503820840 t_pub_submit=1797503820841 t_puback=1797503820842 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:199 t_accept=1797503821838 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:199 mid=202 t_pub_submit=1797503821838
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:199 t_accept=1797503821838 t_pub_submit=1797503821838 t_puback=1797503821840 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:200 t_accept=1797503822835 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:200 mid=203 t_pub_submit=1797503822836
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:200 t_accept=1797503822835 t_pub_submit=1797503822836 t_puback=1797503822837 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:201 t_accept=1797503823814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:201 mid=204 t_pub_submit=1797503823815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:201 t_accept=1797503823814 t_pub_submit=1797503823815 t_puback=1797503823816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:202 t_accept=1797503824814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:202 mid=205 t_pub_submit=1797503824815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:202 t_accept=1797503824814 t_pub_submit=1797503824815 t_puback=1797503824817 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=204 dup_mid=0 enq=204 puback_ok=204 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:203 t_accept=1797503825856 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:203 mid=206 t_pub_submit=1797503825857
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:203 t_accept=1797503825856 t_pub_submit=1797503825857 t_puback=1797503825858 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:204 t_accept=1797503826843 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:204 mid=207 t_pub_submit=1797503826844
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:204 t_accept=1797503826843 t_pub_submit=1797503826844 t_puback=1797503826846 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:205 t_accept=1797503827830 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:205 mid=208 t_pub_submit=1797503827831
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:205 t_accept=1797503827830 t_pub_submit=1797503827831 t_puback=1797503827832 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:206 t_accept=1797503828814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:206 mid=209 t_pub_submit=1797503828815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:206 t_accept=1797503828814 t_pub_submit=1797503828815 t_puback=1797503828816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:207 t_accept=1797503829835 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:207 mid=210 t_pub_submit=1797503829836
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:207 t_accept=1797503829835 t_pub_submit=1797503829836 t_puback=1797503829837 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:208 t_accept=1797503830820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:208 mid=211 t_pub_submit=1797503830820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:208 t_accept=1797503830820 t_pub_submit=1797503830820 t_puback=1797503830821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:209 t_accept=1797503831814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:209 mid=212 t_pub_submit=1797503831815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:209 t_accept=1797503831814 t_pub_submit=1797503831815 t_puback=1797503831816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:210 t_accept=1797503832820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:210 mid=213 t_pub_submit=1797503832821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:210 t_accept=1797503832820 t_pub_submit=1797503832821 t_puback=1797503832822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:211 t_accept=1797503833814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:211 mid=214 t_pub_submit=1797503833814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:211 t_accept=1797503833814 t_pub_submit=1797503833814 t_puback=1797503833815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:212 t_accept=1797503834814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:212 mid=215 t_pub_submit=1797503834814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:212 t_accept=1797503834814 t_pub_submit=1797503834814 t_puback=1797503834816 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=214 dup_mid=0 enq=214 puback_ok=214 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:213 t_accept=1797503835820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:213 mid=216 t_pub_submit=1797503835820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:213 t_accept=1797503835820 t_pub_submit=1797503835820 t_puback=1797503835822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:214 t_accept=1797503836814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:214 mid=217 t_pub_submit=1797503836815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:214 t_accept=1797503836814 t_pub_submit=1797503836815 t_puback=1797503836817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:215 t_accept=1797503837826 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:215 mid=218 t_pub_submit=1797503837826
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:215 t_accept=1797503837826 t_pub_submit=1797503837826 t_puback=1797503837828 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:216 t_accept=1797503838814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:216 mid=219 t_pub_submit=1797503838815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:216 t_accept=1797503838814 t_pub_submit=1797503838815 t_puback=1797503838817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:217 t_accept=1797503839819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:217 mid=220 t_pub_submit=1797503839820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:217 t_accept=1797503839819 t_pub_submit=1797503839820 t_puback=1797503839821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:218 t_accept=1797503840814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:218 mid=221 t_pub_submit=1797503840815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:218 t_accept=1797503840814 t_pub_submit=1797503840815 t_puback=1797503840817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:219 t_accept=1797503841816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:219 mid=222 t_pub_submit=1797503841816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:219 t_accept=1797503841816 t_pub_submit=1797503841816 t_puback=1797503841817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:220 t_accept=1797503842820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:220 mid=223 t_pub_submit=1797503842820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:220 t_accept=1797503842820 t_pub_submit=1797503842820 t_puback=1797503842822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:221 t_accept=1797503843814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:221 mid=224 t_pub_submit=1797503843815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:221 t_accept=1797503843814 t_pub_submit=1797503843815 t_puback=1797503843816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:222 t_accept=1797503844820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:222 mid=225 t_pub_submit=1797503844820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:222 t_accept=1797503844820 t_pub_submit=1797503844820 t_puback=1797503844822 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=224 dup_mid=0 enq=224 puback_ok=224 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:223 t_accept=1797503845814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:223 mid=226 t_pub_submit=1797503845815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:223 t_accept=1797503845814 t_pub_submit=1797503845815 t_puback=1797503845817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:224 t_accept=1797503846819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:224 mid=227 t_pub_submit=1797503846820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:224 t_accept=1797503846819 t_pub_submit=1797503846820 t_puback=1797503846822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:225 t_accept=1797503847820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:225 mid=228 t_pub_submit=1797503847820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:225 t_accept=1797503847820 t_pub_submit=1797503847820 t_puback=1797503847822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:226 t_accept=1797503848814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:226 mid=229 t_pub_submit=1797503848815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:226 t_accept=1797503848814 t_pub_submit=1797503848815 t_puback=1797503848816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:227 t_accept=1797503849820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:227 mid=230 t_pub_submit=1797503849821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:227 t_accept=1797503849820 t_pub_submit=1797503849821 t_puback=1797503849822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:228 t_accept=1797503850815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:228 mid=231 t_pub_submit=1797503850815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:228 t_accept=1797503850815 t_pub_submit=1797503850815 t_puback=1797503850817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:229 t_accept=1797503851819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:229 mid=232 t_pub_submit=1797503851820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:229 t_accept=1797503851819 t_pub_submit=1797503851820 t_puback=1797503851821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:230 t_accept=1797503852814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:230 mid=233 t_pub_submit=1797503852815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:230 t_accept=1797503852814 t_pub_submit=1797503852815 t_puback=1797503852816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:231 t_accept=1797503853819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:231 mid=234 t_pub_submit=1797503853820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:231 t_accept=1797503853819 t_pub_submit=1797503853820 t_puback=1797503853821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:232 t_accept=1797503854814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:232 mid=235 t_pub_submit=1797503854814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:232 t_accept=1797503854814 t_pub_submit=1797503854814 t_puback=1797503854816 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=234 dup_mid=0 enq=234 puback_ok=234 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:233 t_accept=1797503855823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:233 mid=236 t_pub_submit=1797503855823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:233 t_accept=1797503855823 t_pub_submit=1797503855823 t_puback=1797503855825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:234 t_accept=1797503856814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:234 mid=237 t_pub_submit=1797503856815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:234 t_accept=1797503856814 t_pub_submit=1797503856815 t_puback=1797503856816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:235 t_accept=1797503857815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:235 mid=238 t_pub_submit=1797503857815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:235 t_accept=1797503857815 t_pub_submit=1797503857815 t_puback=1797503857817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:236 t_accept=1797503858819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:236 mid=239 t_pub_submit=1797503858820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:236 t_accept=1797503858819 t_pub_submit=1797503858820 t_puback=1797503858821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:237 t_accept=1797503859816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:237 mid=240 t_pub_submit=1797503859817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:237 t_accept=1797503859816 t_pub_submit=1797503859817 t_puback=1797503859818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:238 t_accept=1797503860818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:238 mid=241 t_pub_submit=1797503860818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:238 t_accept=1797503860818 t_pub_submit=1797503860818 t_puback=1797503860820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:239 t_accept=1797503861820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:239 mid=242 t_pub_submit=1797503861820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:239 t_accept=1797503861820 t_pub_submit=1797503861820 t_puback=1797503861821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:240 t_accept=1797503862814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:240 mid=243 t_pub_submit=1797503862815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:240 t_accept=1797503862814 t_pub_submit=1797503862815 t_puback=1797503862817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:241 t_accept=1797503863820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:241 mid=244 t_pub_submit=1797503863820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:241 t_accept=1797503863820 t_pub_submit=1797503863820 t_puback=1797503863822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:242 t_accept=1797503864814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:242 mid=245 t_pub_submit=1797503864815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:242 t_accept=1797503864814 t_pub_submit=1797503864815 t_puback=1797503864817 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=244 dup_mid=0 enq=244 puback_ok=244 puback_fail=0 cmd_rx=0 cmd_ok=0 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:243 t_accept=1797503865814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:243 mid=246 t_pub_submit=1797503865815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:243 t_accept=1797503865814 t_pub_submit=1797503865815 t_puback=1797503865817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:244 t_accept=1797503866819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:244 mid=247 t_pub_submit=1797503866820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:244 t_accept=1797503866819 t_pub_submit=1797503866820 t_puback=1797503866821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:245 t_accept=1797503867814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:245 mid=248 t_pub_submit=1797503867815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:245 t_accept=1797503867814 t_pub_submit=1797503867815 t_puback=1797503867817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:246 t_accept=1797503868819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:246 mid=249 t_pub_submit=1797503868819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:246 t_accept=1797503868819 t_pub_submit=1797503868819 t_puback=1797503868821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:247 t_accept=1797503869814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:247 mid=250 t_pub_submit=1797503869815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:247 t_accept=1797503869814 t_pub_submit=1797503869815 t_puback=1797503869817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:248 t_accept=1797503870819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:248 mid=251 t_pub_submit=1797503870820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:248 t_accept=1797503870819 t_pub_submit=1797503870820 t_puback=1797503870821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:249 t_accept=1797503871818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:249 mid=252 t_pub_submit=1797503871819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:249 t_accept=1797503871818 t_pub_submit=1797503871819 t_puback=1797503871820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:250 t_accept=1797503872814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:250 mid=253 t_pub_submit=1797503872814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:250 t_accept=1797503872814 t_pub_submit=1797503872814 t_puback=1797503872816 q_after=0 -> POPPED
+[CMD-RX] type=LED cmd_id=g02-NON-001 led=1
+[CMD-COAP-SEND] type=LED cmd_id=g02-NON-001 ip=::ffff:10.42.0.36
+/home/long/ee4266_gw/bridge.py:1056: DeprecationWarning: Initializing messages with an mtype is deprecated. Instead, set transport_tuning=aiocoap.Reliable or aiocoap.Unreliable.
+  req = Message(
+[CMD-ACK-PUBACK] topic=ee4266/g02/esp32-2/cmd/led/ack payload={"cmd_id":"g02-NON-001","ver":1,"led":1,"status":"applied","t_applied":1797503873268,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":181}
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:251 t_accept=1797503873820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:251 mid=255 t_pub_submit=1797503873820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:251 t_accept=1797503873820 t_pub_submit=1797503873820 t_puback=1797503873822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:252 t_accept=1797503874815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:252 mid=256 t_pub_submit=1797503874815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:252 t_accept=1797503874815 t_pub_submit=1797503874815 t_puback=1797503874816 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=254 dup_mid=0 enq=254 puback_ok=254 puback_fail=0 cmd_rx=1 cmd_ok=1 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:253 t_accept=1797503875816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:253 mid=257 t_pub_submit=1797503875817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:253 t_accept=1797503875816 t_pub_submit=1797503875817 t_puback=1797503875818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:254 t_accept=1797503876825 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:254 mid=258 t_pub_submit=1797503876826
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:254 t_accept=1797503876825 t_pub_submit=1797503876826 t_puback=1797503876827 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:255 t_accept=1797503877814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:255 mid=259 t_pub_submit=1797503877815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:255 t_accept=1797503877814 t_pub_submit=1797503877815 t_puback=1797503877816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:256 t_accept=1797503878814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:256 mid=260 t_pub_submit=1797503878814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:256 t_accept=1797503878814 t_pub_submit=1797503878814 t_puback=1797503878816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:257 t_accept=1797503879819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:257 mid=261 t_pub_submit=1797503879820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:257 t_accept=1797503879819 t_pub_submit=1797503879820 t_puback=1797503879821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:258 t_accept=1797503880818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:258 mid=262 t_pub_submit=1797503880819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:258 t_accept=1797503880818 t_pub_submit=1797503880819 t_puback=1797503880821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:259 t_accept=1797503881819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:259 mid=263 t_pub_submit=1797503881820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:259 t_accept=1797503881819 t_pub_submit=1797503881820 t_puback=1797503881821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:260 t_accept=1797503882814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:260 mid=264 t_pub_submit=1797503882815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:260 t_accept=1797503882814 t_pub_submit=1797503882815 t_puback=1797503882816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:261 t_accept=1797503883814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:261 mid=265 t_pub_submit=1797503883815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:261 t_accept=1797503883814 t_pub_submit=1797503883815 t_puback=1797503883816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:262 t_accept=1797503884819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:262 mid=266 t_pub_submit=1797503884819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:262 t_accept=1797503884819 t_pub_submit=1797503884819 t_puback=1797503884820 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=264 dup_mid=0 enq=264 puback_ok=264 puback_fail=0 cmd_rx=1 cmd_ok=1 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:263 t_accept=1797503885814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:263 mid=267 t_pub_submit=1797503885815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:263 t_accept=1797503885814 t_pub_submit=1797503885815 t_puback=1797503885816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:264 t_accept=1797503886824 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:264 mid=268 t_pub_submit=1797503886824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:264 t_accept=1797503886824 t_pub_submit=1797503886824 t_puback=1797503886825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:265 t_accept=1797503887818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:265 mid=269 t_pub_submit=1797503887819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:265 t_accept=1797503887818 t_pub_submit=1797503887819 t_puback=1797503887820 q_after=0 -> POPPED
+[CMD-RX] type=LED cmd_id=g02-NON-002 led=0
+[CMD-COAP-SEND] type=LED cmd_id=g02-NON-002 ip=::ffff:10.42.0.36
+[CMD-ACK-PUBACK] topic=ee4266/g02/esp32-2/cmd/led/ack payload={"cmd_id":"g02-NON-002","ver":2,"led":0,"status":"applied","t_applied":1797503888228,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":27}
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:266 t_accept=1797503888828 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:266 mid=271 t_pub_submit=1797503888829
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:266 t_accept=1797503888828 t_pub_submit=1797503888829 t_puback=1797503888830 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:267 t_accept=1797503889814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:267 mid=272 t_pub_submit=1797503889815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:267 t_accept=1797503889814 t_pub_submit=1797503889815 t_puback=1797503889816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:268 t_accept=1797503890814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:268 mid=273 t_pub_submit=1797503890815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:268 t_accept=1797503890814 t_pub_submit=1797503890815 t_puback=1797503890816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:269 t_accept=1797503891824 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:269 mid=274 t_pub_submit=1797503891824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:269 t_accept=1797503891824 t_pub_submit=1797503891824 t_puback=1797503891826 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:270 t_accept=1797503892815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:270 mid=275 t_pub_submit=1797503892815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:270 t_accept=1797503892815 t_pub_submit=1797503892815 t_puback=1797503892817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:271 t_accept=1797503893815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:271 mid=276 t_pub_submit=1797503893815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:271 t_accept=1797503893815 t_pub_submit=1797503893815 t_puback=1797503893816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:272 t_accept=1797503894819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:272 mid=277 t_pub_submit=1797503894819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:272 t_accept=1797503894819 t_pub_submit=1797503894819 t_puback=1797503894821 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=274 dup_mid=0 enq=274 puback_ok=274 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:273 t_accept=1797503895818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:273 mid=278 t_pub_submit=1797503895819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:273 t_accept=1797503895818 t_pub_submit=1797503895819 t_puback=1797503895821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:274 t_accept=1797503896814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:274 mid=279 t_pub_submit=1797503896815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:274 t_accept=1797503896814 t_pub_submit=1797503896815 t_puback=1797503896817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:275 t_accept=1797503897819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:275 mid=280 t_pub_submit=1797503897820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:275 t_accept=1797503897819 t_pub_submit=1797503897820 t_puback=1797503897821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:276 t_accept=1797503898814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:276 mid=281 t_pub_submit=1797503898815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:276 t_accept=1797503898814 t_pub_submit=1797503898815 t_puback=1797503898816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:277 t_accept=1797503899814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:277 mid=282 t_pub_submit=1797503899815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:277 t_accept=1797503899814 t_pub_submit=1797503899815 t_puback=1797503899816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:278 t_accept=1797503900831 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:278 mid=283 t_pub_submit=1797503900831
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:278 t_accept=1797503900831 t_pub_submit=1797503900831 t_puback=1797503900833 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:279 t_accept=1797503901816 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:279 mid=284 t_pub_submit=1797503901817
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:279 t_accept=1797503901816 t_pub_submit=1797503901817 t_puback=1797503901818 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:280 t_accept=1797503902818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:280 mid=285 t_pub_submit=1797503902819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:280 t_accept=1797503902818 t_pub_submit=1797503902819 t_puback=1797503902820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:281 t_accept=1797503903820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:281 mid=286 t_pub_submit=1797503903820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:281 t_accept=1797503903820 t_pub_submit=1797503903820 t_puback=1797503903822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:282 t_accept=1797503904815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:282 mid=287 t_pub_submit=1797503904815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:282 t_accept=1797503904815 t_pub_submit=1797503904815 t_puback=1797503904817 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=284 dup_mid=0 enq=284 puback_ok=284 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:283 t_accept=1797503905821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:283 mid=288 t_pub_submit=1797503905822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:283 t_accept=1797503905821 t_pub_submit=1797503905822 t_puback=1797503905823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:284 t_accept=1797503906825 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:284 mid=289 t_pub_submit=1797503906825
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:284 t_accept=1797503906825 t_pub_submit=1797503906825 t_puback=1797503906827 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:285 t_accept=1797503907814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:285 mid=290 t_pub_submit=1797503907814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:285 t_accept=1797503907814 t_pub_submit=1797503907814 t_puback=1797503907816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:286 t_accept=1797503908814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:286 mid=291 t_pub_submit=1797503908815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:286 t_accept=1797503908814 t_pub_submit=1797503908815 t_puback=1797503908816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:287 t_accept=1797503909819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:287 mid=292 t_pub_submit=1797503909819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:287 t_accept=1797503909819 t_pub_submit=1797503909819 t_puback=1797503909821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:288 t_accept=1797503910814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:288 mid=293 t_pub_submit=1797503910814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:288 t_accept=1797503910814 t_pub_submit=1797503910814 t_puback=1797503910816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:289 t_accept=1797503911814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:289 mid=294 t_pub_submit=1797503911814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:289 t_accept=1797503911814 t_pub_submit=1797503911814 t_puback=1797503911816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:290 t_accept=1797503912819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:290 mid=295 t_pub_submit=1797503912820
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:290 t_accept=1797503912819 t_pub_submit=1797503912820 t_puback=1797503912822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:291 t_accept=1797503913818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:291 mid=296 t_pub_submit=1797503913819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:291 t_accept=1797503913818 t_pub_submit=1797503913819 t_puback=1797503913820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:292 t_accept=1797503914823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:292 mid=297 t_pub_submit=1797503914823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:292 t_accept=1797503914823 t_pub_submit=1797503914823 t_puback=1797503914825 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=294 dup_mid=0 enq=294 puback_ok=294 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:293 t_accept=1797503915813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:293 mid=298 t_pub_submit=1797503915814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:293 t_accept=1797503915813 t_pub_submit=1797503915814 t_puback=1797503915815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:294 t_accept=1797503916813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:294 mid=299 t_pub_submit=1797503916814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:294 t_accept=1797503916813 t_pub_submit=1797503916814 t_puback=1797503916815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:295 t_accept=1797503917818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:295 mid=300 t_pub_submit=1797503917818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:295 t_accept=1797503917818 t_pub_submit=1797503917818 t_puback=1797503917820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:296 t_accept=1797503918813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:296 mid=301 t_pub_submit=1797503918814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:296 t_accept=1797503918813 t_pub_submit=1797503918814 t_puback=1797503918815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:297 t_accept=1797503919818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:297 mid=302 t_pub_submit=1797503919818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:297 t_accept=1797503919818 t_pub_submit=1797503919818 t_puback=1797503919820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:298 t_accept=1797503920814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:298 mid=303 t_pub_submit=1797503920814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:298 t_accept=1797503920814 t_pub_submit=1797503920814 t_puback=1797503920816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:299 t_accept=1797503921814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:299 mid=304 t_pub_submit=1797503921814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:299 t_accept=1797503921814 t_pub_submit=1797503921814 t_puback=1797503921816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:300 t_accept=1797503922818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:300 mid=305 t_pub_submit=1797503922819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:300 t_accept=1797503922818 t_pub_submit=1797503922819 t_puback=1797503922820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:301 t_accept=1797503923814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:301 mid=306 t_pub_submit=1797503923815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:301 t_accept=1797503923814 t_pub_submit=1797503923815 t_puback=1797503923817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:302 t_accept=1797503924819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:302 mid=307 t_pub_submit=1797503924819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:302 t_accept=1797503924819 t_pub_submit=1797503924819 t_puback=1797503924821 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=304 dup_mid=0 enq=304 puback_ok=304 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:303 t_accept=1797503925818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:303 mid=308 t_pub_submit=1797503925819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:303 t_accept=1797503925818 t_pub_submit=1797503925819 t_puback=1797503925820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:304 t_accept=1797503926814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:304 mid=309 t_pub_submit=1797503926814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:304 t_accept=1797503926814 t_pub_submit=1797503926814 t_puback=1797503926816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:305 t_accept=1797503927818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:305 mid=310 t_pub_submit=1797503927818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:305 t_accept=1797503927818 t_pub_submit=1797503927818 t_puback=1797503927820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:306 t_accept=1797503928825 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:306 mid=311 t_pub_submit=1797503928825
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:306 t_accept=1797503928825 t_pub_submit=1797503928825 t_puback=1797503928827 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:307 t_accept=1797503929819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:307 mid=312 t_pub_submit=1797503929819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:307 t_accept=1797503929819 t_pub_submit=1797503929819 t_puback=1797503929821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:308 t_accept=1797503930814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:308 mid=313 t_pub_submit=1797503930815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:308 t_accept=1797503930814 t_pub_submit=1797503930815 t_puback=1797503930816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:309 t_accept=1797503931818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:309 mid=314 t_pub_submit=1797503931819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:309 t_accept=1797503931818 t_pub_submit=1797503931819 t_puback=1797503931820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:310 t_accept=1797503932813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:310 mid=315 t_pub_submit=1797503932813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:310 t_accept=1797503932813 t_pub_submit=1797503932813 t_puback=1797503932815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:311 t_accept=1797503933814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:311 mid=316 t_pub_submit=1797503933814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:311 t_accept=1797503933814 t_pub_submit=1797503933814 t_puback=1797503933816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:312 t_accept=1797503934818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:312 mid=317 t_pub_submit=1797503934819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:312 t_accept=1797503934818 t_pub_submit=1797503934819 t_puback=1797503934820 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=314 dup_mid=0 enq=314 puback_ok=314 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:313 t_accept=1797503935813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:313 mid=318 t_pub_submit=1797503935813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:313 t_accept=1797503935813 t_pub_submit=1797503935813 t_puback=1797503935815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:314 t_accept=1797503936814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:314 mid=319 t_pub_submit=1797503936815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:314 t_accept=1797503936814 t_pub_submit=1797503936815 t_puback=1797503936816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:315 t_accept=1797503937821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:315 mid=320 t_pub_submit=1797503937822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:315 t_accept=1797503937821 t_pub_submit=1797503937822 t_puback=1797503937823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:316 t_accept=1797503938812 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:316 mid=321 t_pub_submit=1797503938813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:316 t_accept=1797503938812 t_pub_submit=1797503938813 t_puback=1797503938815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:317 t_accept=1797503939819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:317 mid=322 t_pub_submit=1797503939819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:317 t_accept=1797503939819 t_pub_submit=1797503939819 t_puback=1797503939821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:318 t_accept=1797503940814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:318 mid=323 t_pub_submit=1797503940815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:318 t_accept=1797503940814 t_pub_submit=1797503940815 t_puback=1797503940816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:319 t_accept=1797503941814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:319 mid=324 t_pub_submit=1797503941814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:319 t_accept=1797503941814 t_pub_submit=1797503941814 t_puback=1797503941816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:320 t_accept=1797503942820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:320 mid=325 t_pub_submit=1797503942821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:320 t_accept=1797503942820 t_pub_submit=1797503942821 t_puback=1797503942822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:321 t_accept=1797503943815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:321 mid=326 t_pub_submit=1797503943816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:321 t_accept=1797503943815 t_pub_submit=1797503943816 t_puback=1797503943817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:322 t_accept=1797503944814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:322 mid=327 t_pub_submit=1797503944815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:322 t_accept=1797503944814 t_pub_submit=1797503944815 t_puback=1797503944816 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=324 dup_mid=0 enq=324 puback_ok=324 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:323 t_accept=1797503945819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:323 mid=328 t_pub_submit=1797503945819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:323 t_accept=1797503945819 t_pub_submit=1797503945819 t_puback=1797503945821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:324 t_accept=1797503946813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:324 mid=329 t_pub_submit=1797503946814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:324 t_accept=1797503946813 t_pub_submit=1797503946814 t_puback=1797503946815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:325 t_accept=1797503947818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:325 mid=330 t_pub_submit=1797503947818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:325 t_accept=1797503947818 t_pub_submit=1797503947818 t_puback=1797503947820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:326 t_accept=1797503948814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:326 mid=331 t_pub_submit=1797503948815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:326 t_accept=1797503948814 t_pub_submit=1797503948815 t_puback=1797503948816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:327 t_accept=1797503949819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:327 mid=332 t_pub_submit=1797503949819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:327 t_accept=1797503949819 t_pub_submit=1797503949819 t_puback=1797503949821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:328 t_accept=1797503950813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:328 mid=333 t_pub_submit=1797503950814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:328 t_accept=1797503950813 t_pub_submit=1797503950814 t_puback=1797503950815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:329 t_accept=1797503951813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:329 mid=334 t_pub_submit=1797503951814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:329 t_accept=1797503951813 t_pub_submit=1797503951814 t_puback=1797503951816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:330 t_accept=1797503952818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:330 mid=335 t_pub_submit=1797503952818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:330 t_accept=1797503952818 t_pub_submit=1797503952818 t_puback=1797503952820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:331 t_accept=1797503953814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:331 mid=336 t_pub_submit=1797503953814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:331 t_accept=1797503953814 t_pub_submit=1797503953814 t_puback=1797503953815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:332 t_accept=1797503954818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:332 mid=337 t_pub_submit=1797503954818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:332 t_accept=1797503954818 t_pub_submit=1797503954818 t_puback=1797503954820 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=334 dup_mid=0 enq=334 puback_ok=334 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:333 t_accept=1797503955833 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:333 mid=338 t_pub_submit=1797503955833
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:333 t_accept=1797503955833 t_pub_submit=1797503955833 t_puback=1797503955835 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:334 t_accept=1797503956815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:334 mid=339 t_pub_submit=1797503956816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:334 t_accept=1797503956815 t_pub_submit=1797503956816 t_puback=1797503956817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:335 t_accept=1797503957822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:335 mid=340 t_pub_submit=1797503957822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:335 t_accept=1797503957822 t_pub_submit=1797503957822 t_puback=1797503957824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:336 t_accept=1797503958821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:336 mid=341 t_pub_submit=1797503958822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:336 t_accept=1797503958821 t_pub_submit=1797503958822 t_puback=1797503958823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:337 t_accept=1797503959815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:337 mid=342 t_pub_submit=1797503959816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:337 t_accept=1797503959815 t_pub_submit=1797503959816 t_puback=1797503959817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:338 t_accept=1797503960818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:338 mid=343 t_pub_submit=1797503960819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:338 t_accept=1797503960818 t_pub_submit=1797503960819 t_puback=1797503960820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:339 t_accept=1797503961814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:339 mid=344 t_pub_submit=1797503961814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:339 t_accept=1797503961814 t_pub_submit=1797503961814 t_puback=1797503961816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:340 t_accept=1797503962818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:340 mid=345 t_pub_submit=1797503962819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:340 t_accept=1797503962818 t_pub_submit=1797503962819 t_puback=1797503962820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:341 t_accept=1797503963813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:341 mid=346 t_pub_submit=1797503963813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:341 t_accept=1797503963813 t_pub_submit=1797503963813 t_puback=1797503963815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:342 t_accept=1797503964815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:342 mid=347 t_pub_submit=1797503964815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:342 t_accept=1797503964815 t_pub_submit=1797503964815 t_puback=1797503964816 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=344 dup_mid=0 enq=344 puback_ok=344 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:343 t_accept=1797503965821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:343 mid=348 t_pub_submit=1797503965821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:343 t_accept=1797503965821 t_pub_submit=1797503965821 t_puback=1797503965823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:344 t_accept=1797503966813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:344 mid=349 t_pub_submit=1797503966813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:344 t_accept=1797503966813 t_pub_submit=1797503966813 t_puback=1797503966815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:345 t_accept=1797503967817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:345 mid=350 t_pub_submit=1797503967818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:345 t_accept=1797503967817 t_pub_submit=1797503967818 t_puback=1797503967819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:346 t_accept=1797503968813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:346 mid=351 t_pub_submit=1797503968814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:346 t_accept=1797503968813 t_pub_submit=1797503968814 t_puback=1797503968815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:347 t_accept=1797503969813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:347 mid=352 t_pub_submit=1797503969813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:347 t_accept=1797503969813 t_pub_submit=1797503969813 t_puback=1797503969815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:348 t_accept=1797503970823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:348 mid=353 t_pub_submit=1797503970824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:348 t_accept=1797503970823 t_pub_submit=1797503970824 t_puback=1797503970825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:349 t_accept=1797503971813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:349 mid=354 t_pub_submit=1797503971813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:349 t_accept=1797503971813 t_pub_submit=1797503971813 t_puback=1797503971815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:350 t_accept=1797503972814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:350 mid=355 t_pub_submit=1797503972814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:350 t_accept=1797503972814 t_pub_submit=1797503972814 t_puback=1797503972816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:351 t_accept=1797503973820 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:351 mid=356 t_pub_submit=1797503973821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:351 t_accept=1797503973820 t_pub_submit=1797503973821 t_puback=1797503973822 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:352 t_accept=1797503974814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:352 mid=357 t_pub_submit=1797503974814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:352 t_accept=1797503974814 t_pub_submit=1797503974814 t_puback=1797503974816 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=354 dup_mid=0 enq=354 puback_ok=354 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:353 t_accept=1797503975823 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:353 mid=358 t_pub_submit=1797503975824
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:353 t_accept=1797503975823 t_pub_submit=1797503975824 t_puback=1797503975825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:354 t_accept=1797503976814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:354 mid=359 t_pub_submit=1797503976814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:354 t_accept=1797503976814 t_pub_submit=1797503976814 t_puback=1797503976816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:355 t_accept=1797503977817 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:355 mid=360 t_pub_submit=1797503977818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:355 t_accept=1797503977817 t_pub_submit=1797503977818 t_puback=1797503977819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:356 t_accept=1797503978813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:356 mid=361 t_pub_submit=1797503978814
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:356 t_accept=1797503978813 t_pub_submit=1797503978814 t_puback=1797503978815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:357 t_accept=1797503979818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:357 mid=362 t_pub_submit=1797503979818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:357 t_accept=1797503979818 t_pub_submit=1797503979818 t_puback=1797503979819 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:358 t_accept=1797503980813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:358 mid=363 t_pub_submit=1797503980813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:358 t_accept=1797503980813 t_pub_submit=1797503980813 t_puback=1797503980815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:359 t_accept=1797503981813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:359 mid=364 t_pub_submit=1797503981813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:359 t_accept=1797503981813 t_pub_submit=1797503981813 t_puback=1797503981815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:360 t_accept=1797503982819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:360 mid=365 t_pub_submit=1797503982819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:360 t_accept=1797503982819 t_pub_submit=1797503982819 t_puback=1797503982821 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:361 t_accept=1797503983812 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:361 mid=366 t_pub_submit=1797503983813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:361 t_accept=1797503983812 t_pub_submit=1797503983813 t_puback=1797503983814 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:362 t_accept=1797503984819 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:362 mid=367 t_pub_submit=1797503984819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:362 t_accept=1797503984819 t_pub_submit=1797503984819 t_puback=1797503984821 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=364 dup_mid=0 enq=364 puback_ok=364 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:363 t_accept=1797503985815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:363 mid=368 t_pub_submit=1797503985816
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:363 t_accept=1797503985815 t_pub_submit=1797503985816 t_puback=1797503985817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:364 t_accept=1797503986813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:364 mid=369 t_pub_submit=1797503986813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:364 t_accept=1797503986813 t_pub_submit=1797503986813 t_puback=1797503986815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:365 t_accept=1797503987822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:365 mid=370 t_pub_submit=1797503987823
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:365 t_accept=1797503987822 t_pub_submit=1797503987823 t_puback=1797503987825 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:366 t_accept=1797503988813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:366 mid=371 t_pub_submit=1797503988813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:366 t_accept=1797503988813 t_pub_submit=1797503988813 t_puback=1797503988815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:367 t_accept=1797503989813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:367 mid=372 t_pub_submit=1797503989813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:367 t_accept=1797503989813 t_pub_submit=1797503989813 t_puback=1797503989815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:368 t_accept=1797503990821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:368 mid=373 t_pub_submit=1797503990821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:368 t_accept=1797503990821 t_pub_submit=1797503990821 t_puback=1797503990823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:369 t_accept=1797503991812 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:369 mid=374 t_pub_submit=1797503991813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:369 t_accept=1797503991812 t_pub_submit=1797503991813 t_puback=1797503991815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:370 t_accept=1797503992821 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:370 mid=375 t_pub_submit=1797503992821
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:370 t_accept=1797503992821 t_pub_submit=1797503992821 t_puback=1797503992823 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:371 t_accept=1797503993813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:371 mid=376 t_pub_submit=1797503993813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:371 t_accept=1797503993813 t_pub_submit=1797503993813 t_puback=1797503993815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:372 t_accept=1797503994826 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:372 mid=377 t_pub_submit=1797503994826
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:372 t_accept=1797503994826 t_pub_submit=1797503994826 t_puback=1797503994828 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=374 dup_mid=0 enq=374 puback_ok=374 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:373 t_accept=1797503995822 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:373 mid=378 t_pub_submit=1797503995822
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:373 t_accept=1797503995822 t_pub_submit=1797503995822 t_puback=1797503995824 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:374 t_accept=1797503996814 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:374 mid=379 t_pub_submit=1797503996815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:374 t_accept=1797503996814 t_pub_submit=1797503996815 t_puback=1797503996816 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:375 t_accept=1797503997818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:375 mid=380 t_pub_submit=1797503997819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:375 t_accept=1797503997818 t_pub_submit=1797503997819 t_puback=1797503997820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:376 t_accept=1797503998813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:376 mid=381 t_pub_submit=1797503998813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:376 t_accept=1797503998813 t_pub_submit=1797503998813 t_puback=1797503998815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:377 t_accept=1797503999812 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:377 mid=382 t_pub_submit=1797503999813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:377 t_accept=1797503999812 t_pub_submit=1797503999813 t_puback=1797503999814 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:378 t_accept=1797504000818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:378 mid=383 t_pub_submit=1797504000818
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:378 t_accept=1797504000818 t_pub_submit=1797504000818 t_puback=1797504000820 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:379 t_accept=1797504001815 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:379 mid=384 t_pub_submit=1797504001815
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:379 t_accept=1797504001815 t_pub_submit=1797504001815 t_puback=1797504001817 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:380 t_accept=1797504002863 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:380 mid=385 t_pub_submit=1797504002864
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:380 t_accept=1797504002863 t_pub_submit=1797504002864 t_puback=1797504002865 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:381 t_accept=1797504003813 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:381 mid=386 t_pub_submit=1797504003813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:381 t_accept=1797504003813 t_pub_submit=1797504003813 t_puback=1797504003815 q_after=0 -> POPPED
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:382 t_accept=1797504004818 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:382 mid=387 t_pub_submit=1797504004819
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:382 t_accept=1797504004818 t_pub_submit=1797504004819 t_puback=1797504004820 q_after=0 -> POPPED
+[GW-STATS] q_cur=0 max_q=7 evicted=0 coap_rx=384 dup_mid=0 enq=384 puback_ok=384 puback_fail=0 cmd_rx=2 cmd_ok=2 cmd_fail=0
+[F5-ACCEPT] key=E1-A-NON-r1:esp32-2:14:383 t_accept=1797504005812 q_len=1 -> 2.04
+[F5-PUB-SUBMIT] key=E1-A-NON-r1:esp32-2:14:383 mid=388 t_pub_submit=1797504005813
+[F5-PUBACK] key=E1-A-NON-r1:esp32-2:14:383 t_accept=1797504005812 t_pub_submit=1797504005813 t_puback=1797504005814 q_after=0 -> POPPED
