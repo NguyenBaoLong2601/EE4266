@@ -1,0 +1,55 @@
+{
+  "run_id": "E4-A-CON-r1",
+  "experiment": "E4",
+  "group_id": "g02",
+  "device_id": "esp32-2",
+  "esp32_ip": "10.42.0.36",
+  "gateway_ip": "10.42.0.1",
+  "mqtt_broker": "192.168.100.2",
+  "mqtt_port": 1883,
+  "mqtt_qos": 1,
+  "duration_seconds": 200,
+  "samples_target": 200,
+  "rate_hz": 1,
+  "flow_A": {
+    "enabled": true,
+    "mode": "A-CON",
+    "protocol": "CoAP CON",
+    "endpoint": "/telemetry",
+    "mqtt_qos": 1,
+    "topic": "ee4266/g02/esp32-2/sensor/temp"
+  },
+  "flow_B": {"enabled": false},
+  "flow_C": {
+    "enabled": true,
+    "protocol": "MQTT QoS 1 -> CoAP PUT CON",
+    "mqtt_qos": 1,
+    "command_topic": "ee4266/g02/esp32-2/cmd/led",
+    "ack_topic": "ee4266/g02/esp32-2/cmd/led/ack"
+  },
+  "bridge_mqtt": {"enabled": true},
+  "logger": {
+    "broker": "127.0.0.1",
+    "port": 1883,
+    "topic": "ee4266/g02/#",
+    "qos": 2
+  },
+  "network": {
+    "condition": "wifi_delay_50ms",
+    "interface": "wlp0s20f3",
+    "netem": true,
+    "delay_ms": 50,
+    "jitter_ms": 0,
+    "loss_percent": 0,
+    "direction": "both",
+    "ifb_interface": "ifb0"
+  },
+  "artifacts": {
+    "wifi_pcap": "wifi.pcap",
+    "uplink_pcap": "up.pcap",
+    "bridge_log": "bridge.log",
+    "server_logger": "server_logger.log",
+    "raw_logger": "raw_logger.log",
+    "run_metadata": "run.json"
+  }
+}

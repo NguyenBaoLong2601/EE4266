@@ -1,0 +1,2 @@
+Trễ 50 ms mỗi chiều trên
+<IF_WIFI>, không jitter

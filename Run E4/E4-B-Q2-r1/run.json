@@ -1,0 +1,45 @@
+{
+  "run_id": "E4-B-Q2-r1",
+  "experiment": "E4",
+  "group_id": "g02",
+  "device_id": "esp32-1",
+  "esp32_ip": "10.42.0.50",
+  "gateway_ip": "10.42.0.1",
+  "mqtt_broker": "192.168.100.2",
+  "mqtt_port": 1883,
+  "mqtt_qos": 2,
+  "duration_seconds": 400,
+  "samples_target": 200,
+  "rate_hz": 0.5,
+  "flow_A": {"enabled": false},
+  "flow_B": {
+    "enabled": true,
+    "mode": "B-Q2",
+    "topic": "ee4266/g02/esp32-1/sensor/temp",
+    "qos": 2
+  },
+  "flow_C": {"enabled": false},
+  "bridge_mqtt": {"enabled": false},
+  "logger": {
+    "broker": "127.0.0.1",
+    "port": 1883,
+    "topic": "ee4266/g02/#",
+    "qos": 2
+  },
+  "network": {
+    "condition": "wifi_delay_50ms",
+    "interface": "wlp0s20f3",
+    "netem": true,
+    "delay_ms": 50,
+    "jitter_ms": 0,
+    "loss_percent": 0,
+    "direction": "both",
+    "ifb_interface": "ifb0"
+  },
+  "artifacts": {
+    "pcap": "combined_B.pcap",
+    "esp32_log": "esp32_source.log",
+    "raw_logger": "raw_logger.log",
+    "run_metadata": "run.json"
+  }
+}
