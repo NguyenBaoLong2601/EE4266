@@ -1,0 +1,95 @@
+{
+  "run_id": "E6-A-CON-r1",
+  "experiment": "E6",
+  "group_id": "g02",
+
+  "device_id": "esp32-2",
+  "esp32_ip": "10.42.0.36",
+  "gateway_ip": "10.42.0.1",
+
+  "mqtt_broker": "192.168.100.2",
+  "mqtt_port": 1883,
+
+  "flow": {
+    "A": {
+      "enabled": true,
+      "mode": "A-CON",
+      "protocol": "CoAP",
+      "message_type": "CON",
+      "resource": "/telemetry",
+      "samples_target": 200,
+      "sample_interval_ms": 1000,
+      "duration_seconds": 200
+    },
+
+    "C": {
+      "enabled": true,
+      "protocol": "MQTT-CoAP",
+      "mqtt_command_topic": "ee4266/g02/esp32-2/cmd/led",
+      "mqtt_ack_topic": "ee4266/g02/esp32-2/cmd/led/ack",
+      "mqtt_qos": 1,
+      "coap_method": "PUT",
+      "coap_resource": "/actuator/led",
+      "coap_message_type": "CON",
+      "command_count": 100,
+      "command_interval_seconds": 2,
+      "command_ttl_ms": 10000,
+      "wait_for_application_ack": true,
+      "expected_ack_status": "applied",
+      "led_pattern": "alternating",
+      "command_id_prefix": "g02-E6-A-CON-r1"
+    }
+  },
+
+  "concurrency": {
+    "enabled": true,
+    "flow_A_and_C_simultaneously": true
+  },
+
+  "bridge_mqtt": {
+    "host": "192.168.100.2",
+    "port": 1883,
+    "group_id": "g02",
+    "publish_qos": 1
+  },
+
+  "logger": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 1883,
+    "topic": "ee4266/g02/#",
+    "qos": 1
+  },
+
+  "network": {
+    "condition": "wifi_loss_0",
+    "impairment_location": "gateway",
+    "interface": "wlp0s20f3",
+    "ifb_interface": "ifb0",
+    "type": "netem",
+    "direction": "both",
+    "loss_percent": 0,
+    "delay_ms": 0,
+    "jitter_ms": 0
+  },
+
+  "timing": {
+    "warmup_seconds": 10,
+    "flow_A_duration_seconds": 200,
+    "flow_C_command_count": 100,
+    "flow_C_interval_seconds": 2,
+    "drain_max_seconds": 120,
+    "watch_seconds": 30
+  },
+
+  "artifacts": {
+    "run_json": "run.json",
+    "bridge_log": "bridge.log",
+    "bridge_f5_csv": "bridge_f5.csv",
+    "raw_logger": "raw_logger.log",
+    "wifi_pcap": "wifi.pcap",
+    "uplink_pcap": "up.pcap",
+    "command_ack_log": "E6_ack.log",
+    "command_result_csv": "E6_commands.csv"
+  }
+}
