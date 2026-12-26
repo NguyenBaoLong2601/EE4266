@@ -1,0 +1,500 @@
+1797668556620|ee4266/g02/esp32-1/status offline
+1797668573192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":1,"ts":1797668573160,"v":25,"coap_mode":"CON"}
+1797668574182|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":2,"ts":1797668574160,"v":25,"coap_mode":"CON"}
+1797668575182|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":3,"ts":1797668575160,"v":25,"coap_mode":"CON"}
+1797668576191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":4,"ts":1797668576160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668577181|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":5,"ts":1797668577160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668578191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":6,"ts":1797668578160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668579181|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":7,"ts":1797668579160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668580188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":8,"ts":1797668580160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668581184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":9,"ts":1797668581160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668582183|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":10,"ts":1797668582160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668583201|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":11,"ts":1797668583160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668584187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":12,"ts":1797668584160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668585195|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":13,"ts":1797668585160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668586184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":14,"ts":1797668586160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668587184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":15,"ts":1797668587160,"v":23.600000381469727,"coap_mode":"CON"}
+1797668588187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":16,"ts":1797668588160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668589196|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":17,"ts":1797668589160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668590188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":18,"ts":1797668590160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668591182|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":19,"ts":1797668591160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668592188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":20,"ts":1797668592160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668593183|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":21,"ts":1797668593160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668594188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":22,"ts":1797668594160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668595184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":23,"ts":1797668595160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668596220|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":24,"ts":1797668596160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668597189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":25,"ts":1797668597160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668598192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":26,"ts":1797668598160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668599192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":27,"ts":1797668599160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668600184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":28,"ts":1797668600160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668601185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":29,"ts":1797668601160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668602189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":30,"ts":1797668602161,"v":23.700000762939453,"coap_mode":"CON"}
+1797668603182|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":31,"ts":1797668603160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668604184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":32,"ts":1797668604160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668605189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":33,"ts":1797668605160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668606193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":34,"ts":1797668606161,"v":23.700000762939453,"coap_mode":"CON"}
+1797668607200|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":35,"ts":1797668607160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668608183|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":36,"ts":1797668608160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668609184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":37,"ts":1797668609160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668610199|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":38,"ts":1797668610160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668611183|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":39,"ts":1797668611160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668612186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":40,"ts":1797668612160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668613189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":41,"ts":1797668613160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668614186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":42,"ts":1797668614160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668615190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":43,"ts":1797668615160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668616184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":44,"ts":1797668616160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668617183|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":45,"ts":1797668617160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668618192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":46,"ts":1797668618160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668619185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":47,"ts":1797668619160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668620185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":48,"ts":1797668620160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668621192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":49,"ts":1797668621160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668622185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":50,"ts":1797668622160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668623207|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":51,"ts":1797668623160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668624184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":52,"ts":1797668624160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668625190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":53,"ts":1797668625160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668626190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":54,"ts":1797668626160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668627186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":55,"ts":1797668627160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668628191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":56,"ts":1797668628160,"v":23.700000762939453,"coap_mode":"CON"}
+1797668629190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":57,"ts":1797668629160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668630187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":58,"ts":1797668630160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668631188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":59,"ts":1797668631160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668632197|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":60,"ts":1797668632160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668633186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":61,"ts":1797668633160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668634189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":62,"ts":1797668634160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668635193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":63,"ts":1797668635160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668636185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":64,"ts":1797668636160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668637209|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":65,"ts":1797668637160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668638186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":66,"ts":1797668638160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668639188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":67,"ts":1797668639160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668640190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":68,"ts":1797668640160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668641186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":69,"ts":1797668641160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668642195|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":70,"ts":1797668642160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668643184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":71,"ts":1797668643160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668644190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":72,"ts":1797668644160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668645191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":73,"ts":1797668645160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668646184|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":74,"ts":1797668646160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668647191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":75,"ts":1797668647160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668648185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":76,"ts":1797668648160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668649189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":77,"ts":1797668649161,"v":23.799999237060547,"coap_mode":"CON"}
+1797668650187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":78,"ts":1797668650160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668651186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":79,"ts":1797668651160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668652190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":80,"ts":1797668652160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668653193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":81,"ts":1797668653160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668654192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":82,"ts":1797668654160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668655185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":83,"ts":1797668655160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668656185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":84,"ts":1797668656160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668657194|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":85,"ts":1797668657160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668658198|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":86,"ts":1797668658160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668659191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":87,"ts":1797668659160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668660186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":88,"ts":1797668660160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668661186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":89,"ts":1797668661160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668662196|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":90,"ts":1797668662160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668663189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":91,"ts":1797668663160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668664186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":92,"ts":1797668664160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668665190|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":93,"ts":1797668665160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668666205|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":94,"ts":1797668666160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668667197|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":95,"ts":1797668667160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668668186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":96,"ts":1797668668160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668669188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":97,"ts":1797668669160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668670192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":98,"ts":1797668670160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668671187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":99,"ts":1797668671160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668672191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":100,"ts":1797668672160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668673185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":101,"ts":1797668673160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668674193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":102,"ts":1797668674160,"v":23.799999237060547,"coap_mode":"CON"}
+1797668675192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":103,"ts":1797668675160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668676191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":104,"ts":1797668676160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668677194|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":105,"ts":1797668677160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668678187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":106,"ts":1797668678160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668679191|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":107,"ts":1797668679160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668680185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":108,"ts":1797668680160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668681185|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":109,"ts":1797668681160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668682193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":110,"ts":1797668682160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668683195|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":111,"ts":1797668683161,"v":23.899999618530273,"coap_mode":"CON"}
+1797668684197|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":112,"ts":1797668684160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668685188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":113,"ts":1797668685160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668685584|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-001","ver":1,"ts":1797668685575,"ttl_ms":10000,"led":1}
+1797668685660|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-001","ver":1,"led":1,"status":"applied","t_applied":1797668685638,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":71}
+1797668686196|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":114,"ts":1797668686160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668687187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":115,"ts":1797668687160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668687604|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-002","ver":2,"ts":1797668687594,"ttl_ms":10000,"led":0}
+1797668687699|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-002","ver":2,"led":0,"status":"applied","t_applied":1797668687673,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":89}
+1797668688186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":116,"ts":1797668688160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668689195|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":117,"ts":1797668689160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668689625|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-003","ver":3,"ts":1797668689615,"ttl_ms":10000,"led":1}
+1797668689747|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-003","ver":3,"led":1,"status":"applied","t_applied":1797668689723,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":118}
+1797668691646|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-004","ver":4,"ts":1797668691636,"ttl_ms":10000,"led":0}
+1797668691791|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-004","ver":4,"led":0,"status":"applied","t_applied":1797668691769,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":141}
+1797668691937|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":118,"ts":1797668690160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668691960|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":119,"ts":1797668691160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668692194|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":120,"ts":1797668692160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668693189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":121,"ts":1797668693160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668693667|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-005","ver":5,"ts":1797668693657,"ttl_ms":10000,"led":1}
+1797668693837|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-005","ver":5,"led":1,"status":"applied","t_applied":1797668693817,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":164}
+1797668694193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":122,"ts":1797668694160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668695186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":123,"ts":1797668695160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668695687|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-006","ver":6,"ts":1797668695677,"ttl_ms":10000,"led":0}
+1797668695892|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-006","ver":6,"led":0,"status":"applied","t_applied":1797668695865,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":200}
+1797668697708|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-007","ver":7,"ts":1797668697698,"ttl_ms":10000,"led":1}
+1797668697934|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-007","ver":7,"led":1,"status":"applied","t_applied":1797668697913,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":221}
+1797668699727|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-008","ver":8,"ts":1797668699717,"ttl_ms":10000,"led":0}
+1797668699775|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-008","ver":8,"led":0,"status":"applied","t_applied":1797668699755,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":43}
+1797668701746|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-009","ver":9,"ts":1797668701737,"ttl_ms":10000,"led":1}
+1797668701830|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-009","ver":9,"led":1,"status":"applied","t_applied":1797668701804,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":79}
+1797668703767|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-010","ver":10,"ts":1797668703758,"ttl_ms":10000,"led":0}
+1797668703854|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":124,"ts":1797668696160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668703877|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":125,"ts":1797668697160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668703884|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-010","ver":10,"led":0,"status":"applied","t_applied":1797668703846,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":113}
+1797668703910|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":126,"ts":1797668698160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668703933|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":127,"ts":1797668699160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668705787|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-011","ver":11,"ts":1797668705777,"ttl_ms":10000,"led":1}
+1797668705930|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-011","ver":11,"led":1,"status":"applied","t_applied":1797668705907,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":138}
+1797668706587|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":128,"ts":1797668700160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668706619|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":129,"ts":1797668701160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668706648|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":130,"ts":1797668702160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668707808|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-012","ver":12,"ts":1797668707798,"ttl_ms":10000,"led":0}
+1797668709387|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":131,"ts":1797668703160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709414|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":132,"ts":1797668704160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709442|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":133,"ts":1797668705160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709463|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":134,"ts":1797668706160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709487|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":135,"ts":1797668707160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709509|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":136,"ts":1797668708160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709534|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":137,"ts":1797668709160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668709828|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-013","ver":13,"ts":1797668709818,"ttl_ms":10000,"led":1}
+1797668710195|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":138,"ts":1797668710160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668711188|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":139,"ts":1797668711160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668711849|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-014","ver":14,"ts":1797668711839,"ttl_ms":10000,"led":0}
+1797668713563|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":140,"ts":1797668712160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668713585|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":141,"ts":1797668713160,"v":24,"coap_mode":"CON"}
+1797668713869|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-015","ver":15,"ts":1797668713859,"ttl_ms":10000,"led":1}
+1797668714186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":142,"ts":1797668714160,"v":24,"coap_mode":"CON"}
+1797668715192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":143,"ts":1797668715160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668715890|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-016","ver":16,"ts":1797668715880,"ttl_ms":10000,"led":0}
+1797668716161|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-012","ver":12,"led":0,"status":"duplicate","t_applied":1797668707948,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":8347}
+1797668716186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":144,"ts":1797668716160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668717192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":145,"ts":1797668717160,"v":24,"coap_mode":"CON"}
+1797668717909|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-017","ver":17,"ts":1797668717899,"ttl_ms":10000,"led":1}
+1797668718186|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":146,"ts":1797668718160,"v":24,"coap_mode":"CON"}
+1797668718413|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-013","ver":13,"led":1,"status":"applied","t_applied":1797668718393,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2200}
+1797668718633|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-014","ver":14,"led":0,"status":"applied","t_applied":1797668718610,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":166}
+1797668719194|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":147,"ts":1797668719160,"v":24,"coap_mode":"CON"}
+1797668719929|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-018","ver":18,"ts":1797668719919,"ttl_ms":10000,"led":0}
+1797668720187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":148,"ts":1797668720160,"v":24,"coap_mode":"CON"}
+1797668721189|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":149,"ts":1797668721160,"v":24,"coap_mode":"CON"}
+1797668721949|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-019","ver":19,"ts":1797668721940,"ttl_ms":10000,"led":1}
+1797668722195|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":150,"ts":1797668722160,"v":24,"coap_mode":"CON"}
+1797668723187|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":151,"ts":1797668723160,"v":24,"coap_mode":"CON"}
+1797668723969|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-020","ver":20,"ts":1797668723960,"ttl_ms":10000,"led":0}
+1797668724193|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":152,"ts":1797668724160,"v":24,"coap_mode":"CON"}
+1797668725192|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":153,"ts":1797668725160,"v":24,"coap_mode":"CON"}
+1797668725990|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-021","ver":21,"ts":1797668725980,"ttl_ms":10000,"led":1}
+1797668726817|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-015","ver":15,"led":0,"status":"expired","t_applied":0,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":8131}
+1797668726884|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-016","ver":16,"led":0,"status":"expired","t_applied":0,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":14}
+1797668727020|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-017","ver":17,"led":1,"status":"applied","t_applied":1797668726993,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":82}
+1797668727224|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-018","ver":18,"led":0,"status":"applied","t_applied":1797668727198,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":151}
+1797668728011|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-022","ver":22,"ts":1797668728152,"ttl_ms":10000,"led":0}
+1797668728692|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":154,"ts":1797668726160,"v":24,"coap_mode":"CON"}
+1797668728713|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":155,"ts":1797668727160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668728739|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":156,"ts":1797668728160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668729883|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-019","ver":19,"led":1,"status":"duplicate","t_applied":1797668727404,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2605}
+1797668730031|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-023","ver":23,"ts":1797668730214,"ttl_ms":10000,"led":1}
+1797668731269|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":157,"ts":1797668729160,"v":24,"coap_mode":"CON"}
+1797668731295|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":158,"ts":1797668730160,"v":24,"coap_mode":"CON"}
+1797668732051|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-024","ver":24,"ts":1797668732418,"ttl_ms":10000,"led":0}
+1797668732141|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-020","ver":20,"led":0,"status":"applied","t_applied":1797668732117,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2205}
+1797668732345|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-021","ver":21,"led":1,"status":"applied","t_applied":1797668732322,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":151}
+1797668732550|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-022","ver":22,"led":0,"status":"applied","t_applied":1797668732522,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":152}
+1797668732749|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-023","ver":23,"led":1,"status":"applied","t_applied":1797668732727,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":146}
+1797668732964|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-024","ver":24,"led":0,"status":"applied","t_applied":1797668732941,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":161}
+1797668734072|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-025","ver":25,"ts":1797668734625,"ttl_ms":10000,"led":1}
+1797668736092|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-026","ver":26,"ts":1797668736828,"ttl_ms":10000,"led":0}
+1797668738113|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-027","ver":27,"ts":1797668738103,"ttl_ms":10000,"led":1}
+1797668739474|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":159,"ts":1797668731160,"v":24,"coap_mode":"CON"}
+1797668740132|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-028","ver":28,"ts":1797668740122,"ttl_ms":10000,"led":0}
+1797668741927|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-025","ver":25,"led":1,"status":"duplicate","t_applied":1797668734161,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":7850}
+1797668742152|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-029","ver":29,"ts":1797668742142,"ttl_ms":10000,"led":1}
+1797668742194|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-026","ver":26,"led":0,"status":"applied","t_applied":1797668742147,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":195}
+1797668742381|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-027","ver":27,"led":1,"status":"applied","t_applied":1797668742352,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":151}
+1797668742585|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-028","ver":28,"led":0,"status":"applied","t_applied":1797668742560,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":151}
+1797668742791|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-029","ver":29,"led":1,"status":"applied","t_applied":1797668742764,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":153}
+1797668744172|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-030","ver":30,"ts":1797668744162,"ttl_ms":10000,"led":0}
+1797668744216|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-030","ver":30,"led":0,"status":"applied","t_applied":1797668744195,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":40}
+1797668746192|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-031","ver":31,"ts":1797668746183,"ttl_ms":10000,"led":1}
+1797668746268|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-031","ver":31,"led":1,"status":"applied","t_applied":1797668746244,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":71}
+1797668746813|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":160,"ts":1797668732160,"v":24,"coap_mode":"CON"}
+1797668748213|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-032","ver":32,"ts":1797668748204,"ttl_ms":10000,"led":0}
+1797668748332|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-032","ver":32,"led":0,"status":"applied","t_applied":1797668748306,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":115}
+1797668749351|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":161,"ts":1797668733160,"v":24,"coap_mode":"CON"}
+1797668750235|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-033","ver":33,"ts":1797668750225,"ttl_ms":10000,"led":1}
+1797668750366|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-033","ver":33,"led":1,"status":"applied","t_applied":1797668750343,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":127}
+1797668752255|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-034","ver":34,"ts":1797668752245,"ttl_ms":10000,"led":0}
+1797668752298|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":162,"ts":1797668734160,"v":24,"coap_mode":"CON"}
+1797668752308|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":163,"ts":1797668735160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668752312|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-034","ver":34,"led":0,"status":"applied","t_applied":1797668752273,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":53}
+1797668752334|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":164,"ts":1797668736160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668752357|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":165,"ts":1797668737160,"v":23.899999618530273,"coap_mode":"CON"}
+1797668752380|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":166,"ts":1797668738160,"v":24,"coap_mode":"CON"}
+1797668752402|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":167,"ts":1797668739160,"v":24,"coap_mode":"CON"}
+1797668752421|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":168,"ts":1797668740160,"v":24,"coap_mode":"CON"}
+1797668752444|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":169,"ts":1797668741160,"v":24,"coap_mode":"CON"}
+1797668752473|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":170,"ts":1797668742160,"v":24,"coap_mode":"CON"}
+1797668754276|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-035","ver":35,"ts":1797668754266,"ttl_ms":10000,"led":1}
+1797668755215|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":171,"ts":1797668743160,"v":24,"coap_mode":"CON"}
+1797668755237|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":172,"ts":1797668744160,"v":24,"coap_mode":"CON"}
+1797668756297|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-036","ver":36,"ts":1797668756287,"ttl_ms":10000,"led":0}
+1797668757132|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-035","ver":35,"led":1,"status":"applied","t_applied":1797668757097,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2852}
+1797668757342|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-036","ver":36,"led":0,"status":"applied","t_applied":1797668757306,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":157}
+1797668757607|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":173,"ts":1797668745160,"v":24,"coap_mode":"CON"}
+1797668758318|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-037","ver":37,"ts":1797668758308,"ttl_ms":10000,"led":1}
+1797668758360|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-037","ver":37,"led":1,"status":"applied","t_applied":1797668758329,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":32}
+1797668760339|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-038","ver":38,"ts":1797668760329,"ttl_ms":10000,"led":0}
+1797668760395|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-038","ver":38,"led":0,"status":"applied","t_applied":1797668760374,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":52}
+1797668762316|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":174,"ts":1797668746160,"v":24,"coap_mode":"CON"}
+1797668762335|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":175,"ts":1797668747160,"v":24,"coap_mode":"CON"}
+1797668762358|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-039","ver":39,"ts":1797668762349,"ttl_ms":10000,"led":1}
+1797668762421|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-039","ver":39,"led":1,"status":"applied","t_applied":1797668762370,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":16}
+1797668764380|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-040","ver":40,"ts":1797668764370,"ttl_ms":10000,"led":0}
+1797668764502|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-040","ver":40,"led":0,"status":"applied","t_applied":1797668764473,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":118}
+1797668765332|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":176,"ts":1797668748160,"v":24,"coap_mode":"CON"}
+1797668765352|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":177,"ts":1797668749160,"v":24,"coap_mode":"CON"}
+1797668765372|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":178,"ts":1797668750160,"v":24,"coap_mode":"CON"}
+1797668765393|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":179,"ts":1797668751160,"v":24,"coap_mode":"CON"}
+1797668765419|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":180,"ts":1797668752160,"v":24,"coap_mode":"CON"}
+1797668766400|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-041","ver":41,"ts":1797668766390,"ttl_ms":10000,"led":1}
+1797668766555|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-041","ver":41,"led":1,"status":"applied","t_applied":1797668766519,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":151}
+1797668768420|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-042","ver":42,"ts":1797668768411,"ttl_ms":10000,"led":0}
+1797668768463|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-042","ver":42,"led":0,"status":"applied","t_applied":1797668768415,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":16}
+1797668770442|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-043","ver":43,"ts":1797668770431,"ttl_ms":10000,"led":1}
+1797668770637|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-043","ver":43,"led":1,"status":"applied","t_applied":1797668770614,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":192}
+1797668772462|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-044","ver":44,"ts":1797668772452,"ttl_ms":10000,"led":0}
+1797668772690|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-044","ver":44,"led":0,"status":"applied","t_applied":1797668772663,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":223}
+1797668774353|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":181,"ts":1797668753160,"v":24,"coap_mode":"CON"}
+1797668774482|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-045","ver":45,"ts":1797668774472,"ttl_ms":10000,"led":1}
+1797668774534|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-045","ver":45,"led":1,"status":"applied","t_applied":1797668774504,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":47}
+1797668776503|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-046","ver":46,"ts":1797668776492,"ttl_ms":10000,"led":0}
+1797668776594|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-046","ver":46,"led":0,"status":"applied","t_applied":1797668776569,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":89}
+1797668776696|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":182,"ts":1797668754160,"v":24,"coap_mode":"CON"}
+1797668776725|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":183,"ts":1797668755160,"v":24,"coap_mode":"CON"}
+1797668776761|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":184,"ts":1797668756160,"v":24,"coap_mode":"CON"}
+1797668776780|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":185,"ts":1797668757160,"v":24,"coap_mode":"CON"}
+1797668776804|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":186,"ts":1797668758160,"v":24,"coap_mode":"CON"}
+1797668776822|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":187,"ts":1797668759160,"v":24,"coap_mode":"CON"}
+1797668778522|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-047","ver":47,"ts":1797668778512,"ttl_ms":10000,"led":1}
+1797668778624|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-047","ver":47,"led":1,"status":"applied","t_applied":1797668778602,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":97}
+1797668779790|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":188,"ts":1797668760160,"v":24,"coap_mode":"CON"}
+1797668779819|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":189,"ts":1797668761160,"v":24,"coap_mode":"CON"}
+1797668779845|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":190,"ts":1797668762160,"v":24,"coap_mode":"CON"}
+1797668779865|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":191,"ts":1797668763160,"v":24,"coap_mode":"CON"}
+1797668780543|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-048","ver":48,"ts":1797668780533,"ttl_ms":10000,"led":0}
+1797668780671|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-048","ver":48,"led":0,"status":"applied","t_applied":1797668780648,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":124}
+1797668782454|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":192,"ts":1797668764160,"v":24,"coap_mode":"CON"}
+1797668782474|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":193,"ts":1797668765160,"v":24,"coap_mode":"CON"}
+1797668782507|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":194,"ts":1797668766160,"v":24,"coap_mode":"CON"}
+1797668782545|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":195,"ts":1797668767160,"v":24,"coap_mode":"CON"}
+1797668782563|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-049","ver":49,"ts":1797668782553,"ttl_ms":10000,"led":1}
+1797668782567|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":196,"ts":1797668768160,"v":24,"coap_mode":"CON"}
+1797668782610|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":197,"ts":1797668769160,"v":24,"coap_mode":"CON"}
+1797668782610|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-049","ver":49,"led":1,"status":"applied","t_applied":1797668782578,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":39}
+1797668782643|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":198,"ts":1797668770160,"v":24,"coap_mode":"CON"}
+1797668782662|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":199,"ts":1797668771160,"v":24,"coap_mode":"CON"}
+1797668782686|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":200,"ts":1797668772160,"v":24,"coap_mode":"CON"}
+1797668782715|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":201,"ts":1797668773160,"v":24,"coap_mode":"CON"}
+1797668782736|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":202,"ts":1797668774160,"v":24,"coap_mode":"CON"}
+1797668782755|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":203,"ts":1797668775160,"v":24,"coap_mode":"CON"}
+1797668782779|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":204,"ts":1797668776160,"v":24,"coap_mode":"CON"}
+1797668782798|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":205,"ts":1797668777160,"v":24,"coap_mode":"CON"}
+1797668782820|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":206,"ts":1797668778160,"v":24,"coap_mode":"CON"}
+1797668782847|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":207,"ts":1797668779160,"v":24,"coap_mode":"CON"}
+1797668782867|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":208,"ts":1797668780160,"v":24,"coap_mode":"CON"}
+1797668782888|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":209,"ts":1797668781160,"v":24,"coap_mode":"CON"}
+1797668782910|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":210,"ts":1797668782160,"v":24,"coap_mode":"CON"}
+1797668784584|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-050","ver":50,"ts":1797668784574,"ttl_ms":10000,"led":0}
+1797668784773|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-050","ver":50,"led":0,"status":"applied","t_applied":1797668784746,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":184}
+1797668786604|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-051","ver":51,"ts":1797668786594,"ttl_ms":10000,"led":1}
+1797668788625|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-052","ver":52,"ts":1797668788614,"ttl_ms":10000,"led":0}
+1797668789318|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-051","ver":51,"led":1,"status":"applied","t_applied":1797668789265,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2708}
+1797668790645|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-053","ver":53,"ts":1797668790635,"ttl_ms":10000,"led":1}
+1797668791046|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":211,"ts":1797668783160,"v":24,"coap_mode":"CON"}
+1797668792392|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-052","ver":52,"led":0,"status":"applied","t_applied":1797668792365,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":3021}
+1797668792559|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-053","ver":53,"led":1,"status":"applied","t_applied":1797668792537,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":113}
+1797668792665|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-054","ver":54,"ts":1797668792655,"ttl_ms":10000,"led":0}
+1797668792772|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-054","ver":54,"led":0,"status":"applied","t_applied":1797668792746,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":102}
+1797668793200|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":212,"ts":1797668784160,"v":24,"coap_mode":"CON"}
+1797668793259|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":213,"ts":1797668785160,"v":24,"coap_mode":"CON"}
+1797668793303|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":214,"ts":1797668786160,"v":24,"coap_mode":"CON"}
+1797668793333|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":215,"ts":1797668787160,"v":24,"coap_mode":"CON"}
+1797668793375|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":216,"ts":1797668788160,"v":24,"coap_mode":"CON"}
+1797668793399|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":217,"ts":1797668789160,"v":24,"coap_mode":"CON"}
+1797668793420|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":218,"ts":1797668790160,"v":24,"coap_mode":"CON"}
+1797668793463|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":219,"ts":1797668791160,"v":24,"coap_mode":"CON"}
+1797668794685|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-055","ver":55,"ts":1797668794675,"ttl_ms":10000,"led":1}
+1797668795648|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":220,"ts":1797668792160,"v":24,"coap_mode":"CON"}
+1797668796706|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-056","ver":56,"ts":1797668796696,"ttl_ms":10000,"led":0}
+1797668798726|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-057","ver":57,"ts":1797668798716,"ttl_ms":10000,"led":1}
+1797668800746|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-058","ver":58,"ts":1797668800736,"ttl_ms":10000,"led":0}
+1797668801972|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-055","ver":55,"led":1,"status":"applied","t_applied":1797668801947,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":7281}
+1797668802181|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-056","ver":56,"led":0,"status":"applied","t_applied":1797668802155,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":157}
+1797668802380|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-057","ver":57,"led":1,"status":"applied","t_applied":1797668802356,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":146}
+1797668802584|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-058","ver":58,"led":0,"status":"applied","t_applied":1797668802561,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":151}
+1797668802767|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-059","ver":59,"ts":1797668802757,"ttl_ms":10000,"led":1}
+1797668802829|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":221,"ts":1797668793160,"v":24,"coap_mode":"CON"}
+1797668802852|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":222,"ts":1797668794160,"v":24,"coap_mode":"CON"}
+1797668802878|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":223,"ts":1797668795160,"v":24,"coap_mode":"CON"}
+1797668802902|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":224,"ts":1797668796160,"v":24,"coap_mode":"CON"}
+1797668802921|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":225,"ts":1797668797160,"v":24,"coap_mode":"CON"}
+1797668802949|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":226,"ts":1797668798160,"v":24,"coap_mode":"CON"}
+1797668802990|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":227,"ts":1797668799160,"v":24,"coap_mode":"CON"}
+1797668803019|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":228,"ts":1797668800160,"v":24,"coap_mode":"CON"}
+1797668804788|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-060","ver":60,"ts":1797668804778,"ttl_ms":10000,"led":0}
+1797668805255|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-059","ver":59,"led":1,"status":"applied","t_applied":1797668805225,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2482}
+1797668805544|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":229,"ts":1797668801160,"v":24,"coap_mode":"CON"}
+1797668805565|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":230,"ts":1797668802160,"v":24,"coap_mode":"CON"}
+1797668805603|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":231,"ts":1797668803160,"v":24,"coap_mode":"CON"}
+1797668805627|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":232,"ts":1797668804160,"v":24,"coap_mode":"CON"}
+1797668805653|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":233,"ts":1797668805160,"v":24,"coap_mode":"CON"}
+1797668806809|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-061","ver":61,"ts":1797668806799,"ttl_ms":10000,"led":1}
+1797668807711|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-060","ver":60,"led":0,"status":"applied","t_applied":1797668807685,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2404}
+1797668807917|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-061","ver":61,"led":1,"status":"applied","t_applied":1797668807888,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":152}
+1797668808645|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":234,"ts":1797668806160,"v":24,"coap_mode":"CON"}
+1797668808830|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-062","ver":62,"ts":1797668808820,"ttl_ms":10000,"led":0}
+1797668808931|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-062","ver":62,"led":0,"status":"applied","t_applied":1797668808909,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":98}
+1797668810849|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-063","ver":63,"ts":1797668810840,"ttl_ms":10000,"led":1}
+1797668810982|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-063","ver":63,"led":1,"status":"applied","t_applied":1797668810958,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":127}
+1797668811202|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":235,"ts":1797668807160,"v":24,"coap_mode":"CON"}
+1797668811226|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":236,"ts":1797668808160,"v":24,"coap_mode":"CON"}
+1797668812870|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-064","ver":64,"ts":1797668812860,"ttl_ms":10000,"led":0}
+1797668813030|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-064","ver":64,"led":0,"status":"applied","t_applied":1797668813005,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":155}
+1797668814891|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-065","ver":65,"ts":1797668814881,"ttl_ms":10000,"led":1}
+1797668815084|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-065","ver":65,"led":1,"status":"applied","t_applied":1797668815057,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":189}
+1797668816912|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-066","ver":66,"ts":1797668816902,"ttl_ms":10000,"led":0}
+1797668817126|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-066","ver":66,"led":0,"status":"applied","t_applied":1797668817101,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":209}
+1797668818931|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-067","ver":67,"ts":1797668818921,"ttl_ms":10000,"led":1}
+1797668818975|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-067","ver":67,"led":1,"status":"applied","t_applied":1797668818947,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":39}
+1797668819221|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":237,"ts":1797668809160,"v":24,"coap_mode":"CON"}
+1797668819240|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":238,"ts":1797668810160,"v":24,"coap_mode":"CON"}
+1797668819267|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":239,"ts":1797668811160,"v":24,"coap_mode":"CON"}
+1797668820951|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-068","ver":68,"ts":1797668820941,"ttl_ms":10000,"led":0}
+1797668821017|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-068","ver":68,"led":0,"status":"applied","t_applied":1797668820993,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":61}
+1797668822970|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-069","ver":69,"ts":1797668822960,"ttl_ms":10000,"led":1}
+1797668823072|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-069","ver":69,"led":1,"status":"applied","t_applied":1797668823043,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":97}
+1797668823691|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":240,"ts":1797668812160,"v":24,"coap_mode":"CON"}
+1797668824990|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-070","ver":70,"ts":1797668824980,"ttl_ms":10000,"led":0}
+1797668826247|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":241,"ts":1797668813160,"v":24,"coap_mode":"CON"}
+1797668826267|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":242,"ts":1797668814160,"v":24,"coap_mode":"CON"}
+1797668826294|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":243,"ts":1797668815160,"v":24,"coap_mode":"CON"}
+1797668826312|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":244,"ts":1797668816160,"v":24,"coap_mode":"CON"}
+1797668826333|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":245,"ts":1797668817160,"v":24,"coap_mode":"CON"}
+1797668826356|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":246,"ts":1797668818160,"v":24,"coap_mode":"CON"}
+1797668826381|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":247,"ts":1797668819160,"v":24,"coap_mode":"CON"}
+1797668826402|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":248,"ts":1797668820161,"v":24,"coap_mode":"CON"}
+1797668826421|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":249,"ts":1797668821160,"v":24,"coap_mode":"CON"}
+1797668826458|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":250,"ts":1797668822160,"v":24,"coap_mode":"CON"}
+1797668826477|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":251,"ts":1797668823160,"v":24,"coap_mode":"CON"}
+1797668827011|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-071","ver":71,"ts":1797668827151,"ttl_ms":10000,"led":1}
+1797668827167|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-070","ver":70,"led":0,"status":"duplicate","t_applied":1797668825088,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2172}
+1797668829032|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-072","ver":72,"ts":1797668829225,"ttl_ms":10000,"led":0}
+1797668829618|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-071","ver":71,"led":1,"status":"applied","t_applied":1797668829594,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2398}
+1797668829823|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-072","ver":72,"led":0,"status":"applied","t_applied":1797668829798,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":152}
+1797668831051|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-073","ver":73,"ts":1797668831423,"ttl_ms":10000,"led":1}
+1797668831263|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-073","ver":73,"led":1,"status":"applied","t_applied":1797668831235,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":206}
+1797668833071|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-074","ver":74,"ts":1797668833623,"ttl_ms":10000,"led":0}
+1797668833114|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-074","ver":74,"led":0,"status":"applied","t_applied":1797668833074,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":23}
+1797668833348|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":252,"ts":1797668824160,"v":24,"coap_mode":"CON"}
+1797668835092|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-075","ver":75,"ts":1797668835820,"ttl_ms":10000,"led":1}
+1797668835147|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-075","ver":75,"led":1,"status":"applied","t_applied":1797668835123,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":51}
+1797668837112|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-076","ver":76,"ts":1797668837103,"ttl_ms":10000,"led":0}
+1797668837197|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-076","ver":76,"led":0,"status":"applied","t_applied":1797668837170,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":80}
+1797668839132|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-077","ver":77,"ts":1797668839123,"ttl_ms":10000,"led":1}
+1797668839250|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-077","ver":77,"led":1,"status":"applied","t_applied":1797668839219,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":113}
+1797668841152|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-078","ver":78,"ts":1797668841142,"ttl_ms":10000,"led":0}
+1797668841293|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-078","ver":78,"led":0,"status":"applied","t_applied":1797668841266,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":136}
+1797668843173|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-079","ver":79,"ts":1797668843163,"ttl_ms":10000,"led":1}
+1797668843346|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-079","ver":79,"led":1,"status":"applied","t_applied":1797668843318,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":169}
+1797668845194|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-080","ver":80,"ts":1797668845184,"ttl_ms":10000,"led":0}
+1797668845397|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-080","ver":80,"led":0,"status":"applied","t_applied":1797668845364,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":198}
+1797668847215|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-081","ver":81,"ts":1797668847205,"ttl_ms":10000,"led":1}
+1797668847435|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-081","ver":81,"led":1,"status":"applied","t_applied":1797668847409,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":215}
+1797668849236|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-082","ver":82,"ts":1797668849226,"ttl_ms":10000,"led":0}
+1797668849280|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-082","ver":82,"led":0,"status":"applied","t_applied":1797668849253,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":40}
+1797668851257|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-083","ver":83,"ts":1797668851247,"ttl_ms":10000,"led":1}
+1797668853277|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-084","ver":84,"ts":1797668853268,"ttl_ms":10000,"led":0}
+1797668853582|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-083","ver":83,"led":1,"status":"duplicate","t_applied":1797668851309,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2321}
+1797668853793|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-084","ver":84,"led":0,"status":"applied","t_applied":1797668853759,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":158}
+1797668855298|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-085","ver":85,"ts":1797668855288,"ttl_ms":10000,"led":1}
+1797668857318|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-086","ver":86,"ts":1797668857308,"ttl_ms":10000,"led":0}
+1797668857675|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-085","ver":85,"led":1,"status":"applied","t_applied":1797668857649,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2372}
+1797668857881|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-086","ver":86,"led":0,"status":"applied","t_applied":1797668857854,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":154}
+1797668858582|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":253,"ts":1797668825160,"v":24,"coap_mode":"CON"}
+1797668858605|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":254,"ts":1797668826160,"v":24,"coap_mode":"CON"}
+1797668858626|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":255,"ts":1797668827160,"v":24,"coap_mode":"CON"}
+1797668858650|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":256,"ts":1797668828160,"v":24,"coap_mode":"CON"}
+1797668859338|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-087","ver":87,"ts":1797668859328,"ttl_ms":10000,"led":1}
+1797668861365|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-088","ver":88,"ts":1797668861348,"ttl_ms":10000,"led":0}
+1797668861401|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":257,"ts":1797668829160,"v":24,"coap_mode":"CON"}
+1797668863386|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-089","ver":89,"ts":1797668863377,"ttl_ms":10000,"led":1}
+1797668865407|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-090","ver":90,"ts":1797668865398,"ttl_ms":10000,"led":0}
+1797668866285|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-087","ver":87,"led":1,"status":"applied","t_applied":1797668866254,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":6941}
+1797668867429|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-091","ver":91,"ts":1797668867419,"ttl_ms":10000,"led":1}
+1797668869206|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":258,"ts":1797668830160,"v":24,"coap_mode":"CON"}
+1797668869229|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":259,"ts":1797668831160,"v":24,"coap_mode":"CON"}
+1797668869233|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-088","ver":88,"led":0,"status":"applied","t_applied":1797668869194,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2897}
+1797668869255|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":260,"ts":1797668832160,"v":24,"coap_mode":"CON"}
+1797668869275|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":261,"ts":1797668833160,"v":24,"coap_mode":"CON"}
+1797668869301|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":262,"ts":1797668834160,"v":24,"coap_mode":"CON"}
+1797668869308|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-089","ver":89,"led":1,"status":"applied","t_applied":1797668869272,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":23}
+1797668869323|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":263,"ts":1797668835160,"v":24,"coap_mode":"CON"}
+1797668869396|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-090","ver":90,"led":0,"status":"applied","t_applied":1797668869348,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":35}
+1797668869448|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-092","ver":92,"ts":1797668869439,"ttl_ms":10000,"led":0}
+1797668869553|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-091","ver":91,"led":1,"status":"applied","t_applied":1797668869527,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":103}
+1797668869757|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-092","ver":92,"led":0,"status":"applied","t_applied":1797668869731,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":152}
+1797668871470|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-093","ver":93,"ts":1797668871460,"ttl_ms":10000,"led":1}
+1797668871599|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":264,"ts":1797668836160,"v":24,"coap_mode":"CON"}
+1797668871609|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-093","ver":93,"led":1,"status":"applied","t_applied":1797668871580,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":135}
+1797668871627|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":265,"ts":1797668837160,"v":24,"coap_mode":"CON"}
+1797668871650|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":266,"ts":1797668838160,"v":24,"coap_mode":"CON"}
+1797668871672|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":267,"ts":1797668839160,"v":24,"coap_mode":"CON"}
+1797668871697|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":268,"ts":1797668840160,"v":24,"coap_mode":"CON"}
+1797668871717|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":269,"ts":1797668841160,"v":24,"coap_mode":"CON"}
+1797668871745|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":270,"ts":1797668842160,"v":24,"coap_mode":"CON"}
+1797668873490|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-094","ver":94,"ts":1797668873480,"ttl_ms":10000,"led":0}
+1797668873656|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-094","ver":94,"led":0,"status":"applied","t_applied":1797668873628,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":162}
+1797668874614|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":271,"ts":1797668843160,"v":24,"coap_mode":"CON"}
+1797668874641|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":272,"ts":1797668844160,"v":24,"coap_mode":"CON"}
+1797668874662|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":273,"ts":1797668845160,"v":24,"coap_mode":"CON"}
+1797668874682|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":274,"ts":1797668846160,"v":24,"coap_mode":"CON"}
+1797668874703|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":275,"ts":1797668847160,"v":24,"coap_mode":"CON"}
+1797668874726|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":276,"ts":1797668848160,"v":24,"coap_mode":"CON"}
+1797668874747|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":277,"ts":1797668849160,"v":24,"coap_mode":"CON"}
+1797668874772|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":278,"ts":1797668850160,"v":24,"coap_mode":"CON"}
+1797668874792|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":279,"ts":1797668851160,"v":24,"coap_mode":"CON"}
+1797668874819|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":280,"ts":1797668852160,"v":24,"coap_mode":"CON"}
+1797668875511|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-095","ver":95,"ts":1797668875501,"ttl_ms":10000,"led":1}
+1797668875697|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-095","ver":95,"led":1,"status":"applied","t_applied":1797668875671,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":182}
+1797668876907|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":281,"ts":1797668853160,"v":24,"coap_mode":"CON"}
+1797668876929|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":282,"ts":1797668854160,"v":24,"coap_mode":"CON"}
+1797668876962|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":283,"ts":1797668855160,"v":24,"coap_mode":"CON"}
+1797668877531|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-096","ver":96,"ts":1797668877521,"ttl_ms":10000,"led":0}
+1797668879240|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":284,"ts":1797668856160,"v":24,"coap_mode":"CON"}
+1797668879263|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":285,"ts":1797668857160,"v":24,"coap_mode":"CON"}
+1797668879295|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":286,"ts":1797668858160,"v":24,"coap_mode":"CON"}
+1797668879559|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-097","ver":97,"ts":1797668879541,"ttl_ms":10000,"led":1}
+1797668879794|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-096","ver":96,"led":0,"status":"applied","t_applied":1797668879768,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":2259}
+1797668879998|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-097","ver":97,"led":1,"status":"applied","t_applied":1797668879972,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":150}
+1797668881581|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-098","ver":98,"ts":1797668881571,"ttl_ms":10000,"led":0}
+1797668881644|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-098","ver":98,"led":0,"status":"applied","t_applied":1797668881613,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":58}
+1797668883601|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-099","ver":99,"ts":1797668883592,"ttl_ms":10000,"led":1}
+1797668883687|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-099","ver":99,"led":1,"status":"applied","t_applied":1797668883660,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":80}
+1797668885630|ee4266/g02/esp32-2/cmd/led {"cmd_id":"g02-E6-0-100","ver":100,"ts":1797668885612,"ttl_ms":10000,"led":0}
+1797668885735|ee4266/g02/esp32-2/cmd/led/ack {"cmd_id":"g02-E6-0-100","ver":100,"led":0,"status":"applied","t_applied":1797668885709,"gateway_coap_code":"2.04 Changed","gateway_rtt_ms":99}
+1797668885790|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":287,"ts":1797668859160,"v":24,"coap_mode":"CON"}
+1797668885826|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":288,"ts":1797668860160,"v":24,"coap_mode":"CON"}
+1797668888685|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":289,"ts":1797668861160,"v":24,"coap_mode":"CON"}
+1797668888712|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":290,"ts":1797668862160,"v":24,"coap_mode":"CON"}
+1797668888731|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":291,"ts":1797668863160,"v":24,"coap_mode":"CON"}
+1797668891697|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":292,"ts":1797668864160,"v":24,"coap_mode":"CON"}
+1797668891716|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":293,"ts":1797668865160,"v":24,"coap_mode":"CON"}
+1797668891735|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":294,"ts":1797668866160,"v":24,"coap_mode":"CON"}
+1797668891772|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":295,"ts":1797668867160,"v":24,"coap_mode":"CON"}
+1797668891794|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":296,"ts":1797668868160,"v":24,"coap_mode":"CON"}
+1797668891818|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":297,"ts":1797668869160,"v":24,"coap_mode":"CON"}
+1797668891838|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":298,"ts":1797668870160,"v":24,"coap_mode":"CON"}
+1797668891862|ee4266/g02/esp32-2/sensor/temperature {"run":"E1-A-CON-r1","dev":"esp32-2","boot":62,"seq":299,"ts":1797668871160,"v":24,"coap_mode":"CON"}
